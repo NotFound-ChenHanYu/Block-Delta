@@ -1,0 +1,101 @@
+{
+  "formatVersion": 1,
+  "events": {
+    "e01": {
+      "soundEvent": "blockdelta:weapon.w02.e01",
+      "sampleIds": [
+        "265881124",
+        "617213867",
+        "910178700"
+      ]
+    },
+    "e02": {
+      "soundEvent": "blockdelta:weapon.w02.e02",
+      "sampleIds": [
+        "837990839"
+      ]
+    },
+    "e03": {
+      "soundEvent": "blockdelta:weapon.w02.e03",
+      "sampleIds": [
+        "191103529",
+        "643281283",
+        "949524583"
+      ]
+    },
+    "e04": {
+      "soundEvent": "blockdelta:weapon.w02.e04",
+      "sampleIds": [
+        "365109234",
+        "510794273",
+        "616212808"
+      ]
+    },
+    "e05": {
+      "soundEvent": "blockdelta:weapon.w02.e05",
+      "sampleIds": [
+        "219305931",
+        "405006432",
+        "506903287",
+        "628092790",
+        "770801737",
+        "886694560"
+      ]
+    },
+    "e06": {
+      "soundEvent": "blockdelta:weapon.w02.e06",
+      "sampleIds": [
+        "285316964",
+        "344606502",
+        "372596024",
+        "445063997",
+        "489611638",
+        "554308241"
+      ]
+    },
+    "e07": {
+      "soundEvent": "blockdelta:weapon.w02.e07",
+      "sampleIds": [
+        "176195242",
+        "201106969",
+        "294473009",
+        "449893023",
+        "477392719",
+        "776501409"
+      ]
+    },
+    "e08": {
+      "soundEvent": "blockdelta:weapon.w02.e08",
+      "sampleIds": [
+        "125905692",
+        "303155130",
+        "500065784",
+        "705926613",
+        "764065061",
+        "892866305"
+      ]
+    },
+    "e09": {
+      "soundEvent": "blockdelta:weapon.w02.e09",
+      "sampleIds": [
+        "215338078",
+        "249321562",
+        "268690755",
+        "337900138",
+        "380485178",
+        "600834837"
+      ]
+    },
+    "e10": {
+      "soundEvent": "blockdelta:weapon.w02.e10",
+      "sampleIds": [
+        "191676326",
+        "399806480",
+        "516674981",
+        "551512171",
+        "755866447",
+        "960183561"
+      ]
+    }
+  }
+}

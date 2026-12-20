@@ -1,0 +1,115 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "elegy",
+      "scalars": {
+        "GemMetallic": 0.0,
+        "GemRoughness": 0.1,
+        "ClearCoatRoughness": 0.05,
+        "Gem0Depth": 0.06,
+        "Gem0tiling": 1.25,
+        "Gem1Depth": 0.08,
+        "Gem1tiling": 0.088,
+        "Gem2Depth": 0.201749,
+        "Gem2tiling": 3.0,
+        "ClearCoatNormalIntensity": 0.8,
+        "ClearCoatNormalTiling": 12.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "Gem1Color": [
+          0.6,
+          0.03,
+          0.0,
+          5.0
+        ],
+        "Gem2Color": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Gem0Color": [
+          0.3,
+          0.0,
+          0.004237,
+          1.0
+        ]
+      },
+      "textures": {
+        "UniqueMap": {},
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern",
+        "flow_pattern": "flow_pattern",
+        "noise_pattern": "energy_pattern"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": false,
+      "translucent": false
+    },
+    "harmonica": {
+      "profile": "collection",
+      "scalars": {
+        "EmissionColor_Switch": 1.0,
+        "UseEmissiveMap": 0.0,
+        "DecalDurationTime": 5.0,
+        "Brightness": 1.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "EmissionColor_Bright": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "Change_EmissionColor_Bright": [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "DecalScaleOffset": [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "CameraVec": [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "textures": {
+        "DecalMap": {},
+        "BaseColorMap": {},
+        "NRMMap": {},
+        "EmissiveMap": {}
+      },
+      "bindings": {
+        "blade": "harmonica_blade",
+        "normal": "harmonica_normal",
+        "mra": "harmonica_normal",
+        "energy_pattern": "harmonica_energy_pattern",
+        "special_mask": "harmonica_special_mask",
+        "flow_pattern": "harmonica_energy_pattern",
+        "noise_pattern": "harmonica_energy_pattern"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": false,
+      "translucent": false
+    }
+  },
+  "clips": {}
+}

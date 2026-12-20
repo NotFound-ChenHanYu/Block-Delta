@@ -1,0 +1,52 @@
+{
+  "format": "RBG1",
+  "source": {
+    "file": "02_动作/01_专属动作/第一人称手部/处刑者_四阶_待机_姿势_第一人称手部__296f2041e1.psa",
+    "sha256": "5ae5127a19fb3d55c32769cd6cd3d0c831616eeebb5aaeeccd14eaa7c3ac0503"
+  },
+  "frame": 0,
+  "units": "meters",
+  "method": "Euclidean world-space distance from source wrist to middle-finger root; finger tracks are not rendered.",
+  "right": {
+    "palmLength": 0.07732907340504694,
+    "wristBone": "RightHand",
+    "palmBone": "RightHandMiddle1",
+    "wristPosition": [
+      -0.11925128643555373,
+      1.4464412372019806,
+      0.3364717538131183
+    ],
+    "palmPosition": [
+      -0.09252085237677796,
+      1.5042317538761023,
+      0.38035256592103894
+    ],
+    "palmOffset": [
+      -0.07459681188869452,
+      -0.01210038957539699,
+      0.016391733786491784
+    ]
+  },
+  "rightPalmLengthMeters": 0.07732907340504694,
+  "left": {
+    "palmLength": 0.07732904740425252,
+    "wristBone": "LeftHand",
+    "palmBone": "LeftHandMiddle1",
+    "wristPosition": [
+      0.1765284071979173,
+      1.4486963249313645,
+      0.3211367612724299
+    ],
+    "palmPosition": [
+      0.15348234028162847,
+      1.4986830359385293,
+      0.37545056333806753
+    ],
+    "palmOffset": [
+      0.07459670801319807,
+      0.012100352299258973,
+      -0.01639178690224955
+    ]
+  },
+  "leftPalmLengthMeters": 0.07732904740425252
+}

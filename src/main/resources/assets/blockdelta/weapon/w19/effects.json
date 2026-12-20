@@ -1,0 +1,73 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "volume",
+      "scalars": {
+        "IridescenceLerp": 1.0,
+        "DepthMax": 2.0,
+        "ScanSpeed": 0.5,
+        "ScatterIntensity": 2.0,
+        "ScatterPower": 2.0,
+        "InnerMax": 1.0,
+        "ScanSpeedY": 0.0,
+        "[Iridescence]Exp01": 2.0,
+        "RoughnessFactor": 0.5,
+        "ThicknessMax": 3.0,
+        "ScatterScale": 1.0,
+        "[Iridescence]Contrast01": 1.0,
+        "Depth": 4.0,
+        "DepthTiling": 3.0,
+        "DepthMin": 0.5,
+        "ScanSpeedX": 0.0,
+        "ThicknessMin": 0.3,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "ScatterColor": [
+          10.0,
+          0.307938,
+          0.0,
+          1.0
+        ],
+        "[Iridescence]Position01": [
+          0.426339,
+          0.625674,
+          1.0,
+          1.0
+        ],
+        "InnerColor": [
+          2.0,
+          0.098024,
+          0.0,
+          1.0
+        ],
+        "[Iridescence]Color01": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {},
+        "MaskMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "special_mask",
+        "flow_pattern": "special_mask",
+        "noise_pattern": "special_mask"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": false,
+      "translucent": false
+    }
+  },
+  "clips": {}
+}

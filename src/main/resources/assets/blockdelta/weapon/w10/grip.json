@@ -1,0 +1,52 @@
+{
+  "format": "RBG1",
+  "source": {
+    "file": "02_动作/01_专属动作/第一人称手部/赤枭_待机_姿势_第一人称手部__a04baec795.psa",
+    "sha256": "6abd96a718c031f2d9dc553a894002c5be27cdf2e363211de76282a32848fcf7"
+  },
+  "frame": 0,
+  "units": "meters",
+  "method": "Euclidean world-space distance from source wrist to middle-finger root; finger tracks are not rendered.",
+  "right": {
+    "palmLength": 0.07732903010122195,
+    "wristBone": "RightHand",
+    "palmBone": "RightHandMiddle1",
+    "wristPosition": [
+      -0.12616791341151568,
+      1.4801946972750566,
+      0.31172590655286686
+    ],
+    "palmPosition": [
+      -0.11612720564737436,
+      1.5374514689308159,
+      0.36272223174940477
+    ],
+    "palmOffset": [
+      -0.07459681188869435,
+      -0.01210033593129338,
+      0.016391523978067136
+    ]
+  },
+  "rightPalmLengthMeters": 0.07732903010122195,
+  "left": {
+    "palmLength": 0.07732912688824893,
+    "wristBone": "LeftHand",
+    "palmBone": "LeftHandMiddle1",
+    "wristPosition": [
+      0.2219467386784526,
+      1.4266108557886343,
+      0.3462558903763177
+    ],
+    "palmPosition": [
+      0.19450357833677168,
+      1.4847407173758935,
+      0.38923944545969563
+    ],
+    "palmOffset": [
+      0.07459676046526054,
+      0.012100368988561427,
+      -0.016391889422324155
+    ]
+  },
+  "leftPalmLengthMeters": 0.07732912688824893
+}

@@ -1,0 +1,249 @@
+{
+  "formatVersion": 1,
+  "weaponFov": 85.0,
+  "fireInterval": 0.5,
+  "equipTime": 0.5,
+  "comboInputBufferLifetime": 0.5,
+  "userOverride": {
+    "specialEquipProbability": 0.2,
+    "specialInspectProbability": 0.10000000372529039,
+    "finishBlendDuration": 0.2
+  },
+  "locomotion": {
+    "absoluteTracks": true,
+    "idleLoop": true,
+    "idleProceduralMotion": false
+  },
+  "clips": {
+    "idle": {
+      "duration": 3.6666666666666665,
+      "frames": 111,
+      "fps": 30.0,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.8333333333333333,
+      "soundMarkers": []
+    },
+    "equip": {
+      "duration": 1.5833333708152149,
+      "frames": 48,
+      "fps": 29.6842098236084,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.7916666854076074,
+      "soundMarkers": [
+        {
+          "start": 0.26562625,
+          "end": 0.26562625,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.0,
+          "event": "e03"
+        }
+      ]
+    },
+    "equip_special": {
+      "duration": 1.0,
+      "frames": 61,
+      "fps": 60.0,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.5,
+      "soundMarkers": [
+        {
+          "start": 0.05720998,
+          "end": 0.05720998,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.0,
+          "event": "e04"
+        }
+      ]
+    },
+    "attack1": {
+      "duration": 2.0,
+      "frames": 61,
+      "fps": 30.0,
+      "rateScale": 1,
+      "blendIn": 0.02,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.0,
+      "soundMarkers": [
+        {
+          "start": 0.04272461,
+          "end": 0.04272461,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.0,
+          "event": "e08"
+        },
+        {
+          "start": 0.6462608,
+          "end": 1.9666533,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 1.3203926,
+          "event": "e05"
+        }
+      ]
+    },
+    "attack2": {
+      "duration": 2.0,
+      "frames": 121,
+      "fps": 60.0,
+      "rateScale": 1,
+      "blendIn": 0.02,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.0,
+      "soundMarkers": [
+        {
+          "start": 0.021918401,
+          "end": 0.021918401,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.0,
+          "event": "e09"
+        },
+        {
+          "start": 0.63702756,
+          "end": 1.941041,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 1.3040135,
+          "event": "e06"
+        }
+      ]
+    },
+    "attack3": {
+      "duration": 2.5,
+      "frames": 151,
+      "fps": 60.0,
+      "rateScale": 1,
+      "blendIn": 0.02,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.25,
+      "soundMarkers": [
+        {
+          "start": 0.047548667,
+          "end": 0.047548667,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.0,
+          "event": "e10"
+        },
+        {
+          "start": 0.8632985,
+          "end": 2.3167133,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 1.4534149,
+          "event": "e07"
+        }
+      ]
+    },
+    "inspect": {
+      "duration": 8.333332803514303,
+      "frames": 501,
+      "fps": 60.000003814697266,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 4.166666401757151,
+      "soundMarkers": [
+        {
+          "start": 0.10325282,
+          "end": 9.016266,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 8.913013,
+          "event": "e02"
+        }
+      ]
+    },
+    "inspect_special": {
+      "duration": 8.166667185889382,
+      "frames": 246,
+      "fps": 29.999998092651367,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 4.083333592944691,
+      "soundMarkers": [
+        {
+          "start": 0.33175832,
+          "end": 7.81135,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 7.4795914,
+          "event": "e01"
+        }
+      ]
+    },
+    "walk": {
+      "duration": 3.6666666666666665,
+      "frames": 111,
+      "fps": 30.0,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.8333333333333333,
+      "soundMarkers": []
+    },
+    "run": {
+      "duration": 2.958333098226142,
+      "frames": 72,
+      "fps": 24.000001907348633,
+      "rateScale": 0.8,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.479166549113071,
+      "soundMarkers": []
+    },
+    "sprint": {
+      "duration": 2.1333334689670225,
+      "frames": 65,
+      "fps": 29.999998092651367,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.0666667344835112,
+      "soundMarkers": []
+    },
+    "sprint_enter": {
+      "duration": 0.2666666836208778,
+      "frames": 9,
+      "fps": 29.999998092651367,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.1333333418104389,
+      "soundMarkers": []
+    },
+    "sprint_exit": {
+      "duration": 0.6333333333333333,
+      "frames": 20,
+      "fps": 30.0,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.31666666666666665,
+      "soundMarkers": []
+    }
+  }
+}

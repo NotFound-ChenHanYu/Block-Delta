@@ -1,0 +1,1882 @@
+{
+  "schemaVersion": 1,
+  "format": "BDP1",
+  "boneCount": 27,
+  "clips": {
+    "common/idle": {
+      "frames": 141,
+      "rate": 30.000001907348633,
+      "duration": 4.666666369968009
+    },
+    "common/reference": {
+      "frames": 3,
+      "rate": 59.999996185302734,
+      "duration": 0.033333335452609726
+    },
+    "common/body_reference": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "common/crouch": {
+      "frames": 101,
+      "rate": 30.0,
+      "duration": 3.3333333333333335
+    },
+    "common/crouch_enter": {
+      "frames": 16,
+      "rate": 45.0,
+      "duration": 0.3333333333333333
+    },
+    "common/crouch_exit": {
+      "frames": 17,
+      "rate": 44.999996185302734,
+      "duration": 0.355555585696376
+    },
+    "common/sprint_enter": {
+      "frames": 43,
+      "rate": 30.0,
+      "duration": 1.4
+    },
+    "common/sprint_exit": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/crouch_sprint_f": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "common/swim_idle": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/underwater_idle": {
+      "frames": 47,
+      "rate": 30.0,
+      "duration": 1.5333333333333334
+    },
+    "common/swim_up": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/swim_down": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/turn_left": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/turn_right": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/walk_f": {
+      "frames": 29,
+      "rate": 30.0,
+      "duration": 0.9333333333333333
+    },
+    "common/run_f": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/crouch_walk_f": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/crouch_run_f": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/walk_enter_f": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/run_enter_f": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/swim_f": {
+      "frames": 36,
+      "rate": 30.000001907348633,
+      "duration": 1.1666665924920023
+    },
+    "common/swim_up_f": {
+      "frames": 36,
+      "rate": 30.000001907348633,
+      "duration": 1.1666665924920023
+    },
+    "common/swim_down_f": {
+      "frames": 36,
+      "rate": 30.000001907348633,
+      "duration": 1.1666665924920023
+    },
+    "common/walk_fr": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/run_fr": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/crouch_walk_fr": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/crouch_run_fr": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/walk_enter_fr": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/run_enter_fr": {
+      "frames": 51,
+      "rate": 30.0,
+      "duration": 1.6666666666666667
+    },
+    "common/swim_fr": {
+      "frames": 34,
+      "rate": 30.0,
+      "duration": 1.1
+    },
+    "common/swim_up_fr": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/swim_down_fr": {
+      "frames": 34,
+      "rate": 30.0,
+      "duration": 1.1
+    },
+    "common/walk_r": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/run_r": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/crouch_walk_r": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "common/crouch_run_r": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/walk_enter_r": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/run_enter_r": {
+      "frames": 58,
+      "rate": 30.0,
+      "duration": 1.9
+    },
+    "common/swim_r": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/swim_up_r": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/swim_down_r": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/walk_br": {
+      "frames": 33,
+      "rate": 34.19999694824219,
+      "duration": 0.9356725981124608
+    },
+    "common/run_br": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "common/crouch_walk_br": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/crouch_run_br": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/walk_enter_br": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/run_enter_br": {
+      "frames": 47,
+      "rate": 30.0,
+      "duration": 1.5333333333333334
+    },
+    "common/swim_br": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/swim_up_br": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/swim_down_br": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/walk_b": {
+      "frames": 31,
+      "rate": 34.20000076293945,
+      "duration": 0.8771929628875696
+    },
+    "common/run_b": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "common/crouch_walk_b": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/crouch_run_b": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/walk_enter_b": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/run_enter_b": {
+      "frames": 52,
+      "rate": 30.0,
+      "duration": 1.7
+    },
+    "common/swim_b": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/swim_up_b": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/swim_down_b": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/walk_bl": {
+      "frames": 33,
+      "rate": 34.19999694824219,
+      "duration": 0.9356725981124608
+    },
+    "common/run_bl": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "common/crouch_walk_bl": {
+      "frames": 43,
+      "rate": 30.0,
+      "duration": 1.4
+    },
+    "common/crouch_run_bl": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/walk_enter_bl": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/run_enter_bl": {
+      "frames": 47,
+      "rate": 30.0,
+      "duration": 1.5333333333333334
+    },
+    "common/swim_bl": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/swim_up_bl": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/swim_down_bl": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/walk_l": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/run_l": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/crouch_walk_l": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "common/crouch_run_l": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/walk_enter_l": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/run_enter_l": {
+      "frames": 50,
+      "rate": 30.0,
+      "duration": 1.6333333333333333
+    },
+    "common/swim_l": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/swim_up_l": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/swim_down_l": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/walk_fl": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/run_fl": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/crouch_walk_fl": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/crouch_run_fl": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/walk_enter_fl": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "common/run_enter_fl": {
+      "frames": 46,
+      "rate": 30.0,
+      "duration": 1.5
+    },
+    "common/swim_fl": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/swim_up_fl": {
+      "frames": 41,
+      "rate": 30.0,
+      "duration": 1.3333333333333333
+    },
+    "common/swim_down_fl": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/sprint_f": {
+      "frames": 17,
+      "rate": 28.499998092651367,
+      "duration": 0.561403546343589
+    },
+    "common/swim_sprint_f": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/sprint_fr": {
+      "frames": 17,
+      "rate": 29.999998092651367,
+      "duration": 0.5333333672417556
+    },
+    "common/swim_sprint_fr": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/sprint_fl": {
+      "frames": 17,
+      "rate": 29.999998092651367,
+      "duration": 0.5333333672417556
+    },
+    "common/swim_sprint_fl": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "common/jump_enter": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/jump_loop": {
+      "frames": 25,
+      "rate": 30.0,
+      "duration": 0.8
+    },
+    "common/jump_land": {
+      "frames": 21,
+      "rate": 30.0,
+      "duration": 0.6666666666666666
+    },
+    "common/run_jump_enter": {
+      "frames": 24,
+      "rate": 30.0,
+      "duration": 0.7666666666666667
+    },
+    "common/run_jump_loop": {
+      "frames": 25,
+      "rate": 30.0,
+      "duration": 0.8
+    },
+    "common/run_jump_land": {
+      "frames": 45,
+      "rate": 30.0,
+      "duration": 1.4666666666666666
+    },
+    "common/sprint_jump_land": {
+      "frames": 58,
+      "rate": 30.0,
+      "duration": 1.9
+    },
+    "w01/normal/attack1": {
+      "frames": 91,
+      "rate": 60.0,
+      "duration": 1.5
+    },
+    "w01/normal/attack2": {
+      "frames": 95,
+      "rate": 59.999996185302734,
+      "duration": 1.5666667662726572
+    },
+    "w01/normal/attack3": {
+      "frames": 153,
+      "rate": 60.0,
+      "duration": 2.533333333333333
+    },
+    "w01/normal/equip": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "w01/normal/equip_special": {
+      "frames": 89,
+      "rate": 60.0,
+      "duration": 1.4666666666666666
+    },
+    "w01/normal/idle_pose": {
+      "frames": 4,
+      "rate": 60.0,
+      "duration": 0.05
+    },
+    "w02/normal/attack1": {
+      "frames": 104,
+      "rate": 60.0,
+      "duration": 1.7166666666666666
+    },
+    "w02/normal/attack2": {
+      "frames": 116,
+      "rate": 60.0,
+      "duration": 1.9166666666666667
+    },
+    "w02/normal/attack3": {
+      "frames": 132,
+      "rate": 60.0,
+      "duration": 2.183333333333333
+    },
+    "w02/normal/equip": {
+      "frames": 91,
+      "rate": 60.0,
+      "duration": 1.5
+    },
+    "w02/normal/equip_special": {
+      "frames": 95,
+      "rate": 59.999996185302734,
+      "duration": 1.5666667662726572
+    },
+    "w02/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w03/normal/attack1": {
+      "frames": 121,
+      "rate": 60.0,
+      "duration": 2.0
+    },
+    "w03/normal/attack2": {
+      "frames": 133,
+      "rate": 60.0,
+      "duration": 2.2
+    },
+    "w03/normal/attack3": {
+      "frames": 166,
+      "rate": 60.0,
+      "duration": 2.75
+    },
+    "w03/normal/equip": {
+      "frames": 83,
+      "rate": 60.0,
+      "duration": 1.3666666666666667
+    },
+    "w03/normal/equip_special": {
+      "frames": 65,
+      "rate": 59.999996185302734,
+      "duration": 1.0666667344835112
+    },
+    "w03/normal/idle_pose": {
+      "frames": 26,
+      "rate": 60.0,
+      "duration": 0.4166666666666667
+    },
+    "w04/normal/attack1": {
+      "frames": 59,
+      "rate": 30.0,
+      "duration": 1.9333333333333333
+    },
+    "w04/normal/attack2": {
+      "frames": 64,
+      "rate": 29.76378059387207,
+      "duration": 2.1166665908352646
+    },
+    "w04/normal/attack3": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w04/normal/equip": {
+      "frames": 76,
+      "rate": 60.0,
+      "duration": 1.25
+    },
+    "w04/normal/equip_special": {
+      "frames": 64,
+      "rate": 60.000003814697266,
+      "duration": 1.049999933242802
+    },
+    "w04/normal/idle_pose": {
+      "frames": 101,
+      "rate": 60.0,
+      "duration": 1.6666666666666667
+    },
+    "w05/normal/attack1": {
+      "frames": 117,
+      "rate": 60.0,
+      "duration": 1.9333333333333333
+    },
+    "w05/normal/attack2": {
+      "frames": 129,
+      "rate": 59.999996185302734,
+      "duration": 2.1333334689670225
+    },
+    "w05/normal/attack3": {
+      "frames": 198,
+      "rate": 60.0,
+      "duration": 3.283333333333333
+    },
+    "w05/normal/equip": {
+      "frames": 75,
+      "rate": 60.0,
+      "duration": 1.2333333333333334
+    },
+    "w05/normal/equip_special": {
+      "frames": 90,
+      "rate": 60.0,
+      "duration": 1.4833333333333334
+    },
+    "w05/normal/idle_pose": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w06/sheathed/sprint": {
+      "frames": 17,
+      "rate": 28.499998092651367,
+      "duration": 0.561403546343589
+    },
+    "w06/sheathed/sprint_enter": {
+      "frames": 43,
+      "rate": 30.0,
+      "duration": 1.4
+    },
+    "w06/sheathed/equip": {
+      "frames": 106,
+      "rate": 60.0,
+      "duration": 1.75
+    },
+    "w06/sheathed/attack1": {
+      "frames": 211,
+      "rate": 60.0,
+      "duration": 3.5
+    },
+    "w06/sheathed/attack2": {
+      "frames": 159,
+      "rate": 59.999996185302734,
+      "duration": 2.6333335007561685
+    },
+    "w06/sheathed/attack3": {
+      "frames": 216,
+      "rate": 60.0,
+      "duration": 3.5833333333333335
+    },
+    "w06/sheathed/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w06/drawn/sprint": {
+      "frames": 17,
+      "rate": 28.499998092651367,
+      "duration": 0.561403546343589
+    },
+    "w06/drawn/sprint_enter": {
+      "frames": 43,
+      "rate": 30.0,
+      "duration": 1.4
+    },
+    "w06/drawn/crouch_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w06/drawn/equip": {
+      "frames": 79,
+      "rate": 60.000003814697266,
+      "duration": 1.299999917348231
+    },
+    "w06/drawn/attack1": {
+      "frames": 131,
+      "rate": 59.999996185302734,
+      "duration": 2.1666668044196324
+    },
+    "w06/drawn/attack2": {
+      "frames": 164,
+      "rate": 60.0,
+      "duration": 2.716666666666667
+    },
+    "w06/drawn/attack3": {
+      "frames": 216,
+      "rate": 60.0,
+      "duration": 3.5833333333333335
+    },
+    "w06/drawn/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w07/normal/attack1": {
+      "frames": 53,
+      "rate": 29.714284896850586,
+      "duration": 1.7500000481422144
+    },
+    "w07/normal/attack2": {
+      "frames": 49,
+      "rate": 29.69072151184082,
+      "duration": 1.6166666741613989
+    },
+    "w07/normal/attack3": {
+      "frames": 66,
+      "rate": 29.999998092651367,
+      "duration": 2.1666668044196324
+    },
+    "w07/normal/equip": {
+      "frames": 61,
+      "rate": 60.0,
+      "duration": 1.0
+    },
+    "w07/normal/equip_special": {
+      "frames": 61,
+      "rate": 60.0,
+      "duration": 1.0
+    },
+    "w07/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w08/normal/attack1": {
+      "frames": 35,
+      "rate": 30.0,
+      "duration": 1.1333333333333333
+    },
+    "w08/normal/attack2": {
+      "frames": 55,
+      "rate": 30.0,
+      "duration": 1.8
+    },
+    "w08/normal/attack3": {
+      "frames": 53,
+      "rate": 30.0,
+      "duration": 1.7333333333333334
+    },
+    "w08/normal/equip": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "w08/normal/equip_special": {
+      "frames": 30,
+      "rate": 30.0,
+      "duration": 0.9666666666666667
+    },
+    "w08/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w09/normal/attack1": {
+      "frames": 55,
+      "rate": 30.0,
+      "duration": 1.8
+    },
+    "w09/normal/attack2": {
+      "frames": 53,
+      "rate": 30.0,
+      "duration": 1.7333333333333334
+    },
+    "w09/normal/attack3": {
+      "frames": 73,
+      "rate": 29.793102264404297,
+      "duration": 2.416666762696376
+    },
+    "w09/normal/equip": {
+      "frames": 81,
+      "rate": 60.0,
+      "duration": 1.3333333333333333
+    },
+    "w09/normal/equip_special": {
+      "frames": 71,
+      "rate": 60.000003814697266,
+      "duration": 1.1666665924920023
+    },
+    "w09/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w10/normal/attack1": {
+      "frames": 38,
+      "rate": 29.600000381469727,
+      "duration": 1.2499999838906368
+    },
+    "w10/normal/attack2": {
+      "frames": 45,
+      "rate": 30.0,
+      "duration": 1.4666666666666666
+    },
+    "w10/normal/attack3": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "w10/normal/equip": {
+      "frames": 56,
+      "rate": 60.0,
+      "duration": 0.9166666666666666
+    },
+    "w10/normal/inspect": {
+      "frames": 340,
+      "rate": 30.0,
+      "duration": 11.3
+    },
+    "w10/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "unarmed/normal/attack1": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "unarmed/normal/idlePose": {
+      "frames": 3,
+      "rate": 59.999996185302734,
+      "duration": 0.033333335452609726
+    },
+    "unarmed/normal/idleReference": {
+      "frames": 3,
+      "rate": 59.999996185302734,
+      "duration": 0.033333335452609726
+    },
+    "unarmed/normal/crouchPose": {
+      "frames": 101,
+      "rate": 30.0,
+      "duration": 3.3333333333333335
+    },
+    "unarmed/normal/crouchReference": {
+      "frames": 101,
+      "rate": 30.0,
+      "duration": 3.3333333333333335
+    },
+    "unarmed/normal/relaxed": {
+      "frames": 193,
+      "rate": 30.0,
+      "duration": 6.4
+    },
+    "common/prone_idle": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "common/prone_reference": {
+      "frames": 3,
+      "rate": 59.999996185302734,
+      "duration": 0.033333335452609726
+    },
+    "common/prone_enter": {
+      "frames": 22,
+      "rate": 39.900001525878906,
+      "duration": 0.5263157693460118
+    },
+    "common/prone_exit": {
+      "frames": 30,
+      "rate": 39.900001525878906,
+      "duration": 0.7268170148111591
+    },
+    "common/prone_f": {
+      "frames": 39,
+      "rate": 30.0,
+      "duration": 1.2666666666666666
+    },
+    "common/prone_fr": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/prone_r": {
+      "frames": 29,
+      "rate": 30.0,
+      "duration": 0.9333333333333333
+    },
+    "common/prone_br": {
+      "frames": 31,
+      "rate": 34.20000076293945,
+      "duration": 0.8771929628875696
+    },
+    "common/prone_b": {
+      "frames": 33,
+      "rate": 34.19999694824219,
+      "duration": 0.9356725981124608
+    },
+    "common/prone_bl": {
+      "frames": 33,
+      "rate": 38.999996185302734,
+      "duration": 0.820512900769444
+    },
+    "common/prone_l": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "common/prone_fl": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "w01/normal/prone_attack1": {
+      "frames": 89,
+      "rate": 60.0,
+      "duration": 1.4666666666666666
+    },
+    "w01/normal/prone_attack2": {
+      "frames": 101,
+      "rate": 60.0,
+      "duration": 1.6666666666666667
+    },
+    "w01/normal/prone_attack3": {
+      "frames": 153,
+      "rate": 60.0,
+      "duration": 2.533333333333333
+    },
+    "w01/normal/prone_pose": {
+      "frames": 4,
+      "rate": 60.0,
+      "duration": 0.05
+    },
+    "w01/normal/prone_equip": {
+      "frames": 37,
+      "rate": 29.999998092651367,
+      "duration": 1.2000000762939502
+    },
+    "w01/normal/prone_equip_special": {
+      "frames": 89,
+      "rate": 60.0,
+      "duration": 1.4666666666666666
+    },
+    "w02/normal/prone_attack1": {
+      "frames": 104,
+      "rate": 60.0,
+      "duration": 1.7166666666666666
+    },
+    "w02/normal/prone_attack2": {
+      "frames": 116,
+      "rate": 60.0,
+      "duration": 1.9166666666666667
+    },
+    "w02/normal/prone_attack3": {
+      "frames": 132,
+      "rate": 60.0,
+      "duration": 2.183333333333333
+    },
+    "w02/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w02/normal/prone_equip": {
+      "frames": 91,
+      "rate": 60.0,
+      "duration": 1.5
+    },
+    "w02/normal/prone_equip_special": {
+      "frames": 95,
+      "rate": 59.999996185302734,
+      "duration": 1.5666667662726572
+    },
+    "w03/normal/prone_attack1": {
+      "frames": 121,
+      "rate": 60.0,
+      "duration": 2.0
+    },
+    "w03/normal/prone_attack2": {
+      "frames": 133,
+      "rate": 60.0,
+      "duration": 2.2
+    },
+    "w03/normal/prone_attack3": {
+      "frames": 166,
+      "rate": 60.0,
+      "duration": 2.75
+    },
+    "w03/normal/prone_pose": {
+      "frames": 11,
+      "rate": 60.0,
+      "duration": 0.16666666666666666
+    },
+    "w03/normal/prone_equip": {
+      "frames": 83,
+      "rate": 60.0,
+      "duration": 1.3666666666666667
+    },
+    "w03/normal/prone_equip_special": {
+      "frames": 65,
+      "rate": 59.999996185302734,
+      "duration": 1.0666667344835112
+    },
+    "w04/normal/prone_attack1": {
+      "frames": 59,
+      "rate": 30.0,
+      "duration": 1.9333333333333333
+    },
+    "w04/normal/prone_attack2": {
+      "frames": 64,
+      "rate": 29.76378059387207,
+      "duration": 2.1166665908352646
+    },
+    "w04/normal/prone_attack3": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w04/normal/prone_pose": {
+      "frames": 11,
+      "rate": 60.0,
+      "duration": 0.16666666666666666
+    },
+    "w04/normal/prone_equip": {
+      "frames": 76,
+      "rate": 60.0,
+      "duration": 1.25
+    },
+    "w04/normal/prone_equip_special": {
+      "frames": 64,
+      "rate": 60.000003814697266,
+      "duration": 1.049999933242802
+    },
+    "w05/normal/prone_attack1": {
+      "frames": 117,
+      "rate": 60.0,
+      "duration": 1.9333333333333333
+    },
+    "w05/normal/prone_attack2": {
+      "frames": 129,
+      "rate": 59.999996185302734,
+      "duration": 2.1333334689670225
+    },
+    "w05/normal/prone_attack3": {
+      "frames": 198,
+      "rate": 60.0,
+      "duration": 3.283333333333333
+    },
+    "w05/normal/prone_pose": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w05/normal/prone_equip": {
+      "frames": 75,
+      "rate": 60.0,
+      "duration": 1.2333333333333334
+    },
+    "w05/normal/prone_equip_special": {
+      "frames": 90,
+      "rate": 60.0,
+      "duration": 1.4833333333333334
+    },
+    "w05/angel/prone_attack1": {
+      "frames": 117,
+      "rate": 60.0,
+      "duration": 1.9333333333333333
+    },
+    "w05/angel/prone_attack2": {
+      "frames": 129,
+      "rate": 59.999996185302734,
+      "duration": 2.1333334689670225
+    },
+    "w05/angel/prone_attack3": {
+      "frames": 198,
+      "rate": 60.0,
+      "duration": 3.283333333333333
+    },
+    "w05/angel/prone_pose": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w05/angel/prone_equip": {
+      "frames": 75,
+      "rate": 60.0,
+      "duration": 1.2333333333333334
+    },
+    "w05/angel/prone_equip_special": {
+      "frames": 90,
+      "rate": 60.0,
+      "duration": 1.4833333333333334
+    },
+    "w06/sheathed/prone_attack1": {
+      "frames": 211,
+      "rate": 60.0,
+      "duration": 3.5
+    },
+    "w06/sheathed/prone_attack2": {
+      "frames": 159,
+      "rate": 59.999996185302734,
+      "duration": 2.6333335007561685
+    },
+    "w06/sheathed/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w06/sheathed/prone_equip": {
+      "frames": 106,
+      "rate": 60.0,
+      "duration": 1.75
+    },
+    "w06/drawn/prone_attack1": {
+      "frames": 131,
+      "rate": 59.999996185302734,
+      "duration": 2.1666668044196324
+    },
+    "w06/drawn/prone_attack2": {
+      "frames": 164,
+      "rate": 60.0,
+      "duration": 2.716666666666667
+    },
+    "w06/drawn/prone_attack3": {
+      "frames": 216,
+      "rate": 60.0,
+      "duration": 3.5833333333333335
+    },
+    "w06/drawn/prone_pose": {
+      "frames": 101,
+      "rate": 30.0,
+      "duration": 3.3333333333333335
+    },
+    "w06/drawn/prone_equip": {
+      "frames": 79,
+      "rate": 60.000003814697266,
+      "duration": 1.299999917348231
+    },
+    "w07/normal/prone_attack1": {
+      "frames": 53,
+      "rate": 29.714284896850586,
+      "duration": 1.7500000481422144
+    },
+    "w07/normal/prone_attack2": {
+      "frames": 49,
+      "rate": 29.69072151184082,
+      "duration": 1.6166666741613989
+    },
+    "w07/normal/prone_attack3": {
+      "frames": 66,
+      "rate": 29.999998092651367,
+      "duration": 2.1666668044196324
+    },
+    "w07/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w07/normal/prone_equip": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "w07/normal/prone_equip_special": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "w08/normal/prone_attack1": {
+      "frames": 34,
+      "rate": 30.0,
+      "duration": 1.1
+    },
+    "w08/normal/prone_attack2": {
+      "frames": 53,
+      "rate": 30.0,
+      "duration": 1.7333333333333334
+    },
+    "w08/normal/prone_attack3": {
+      "frames": 53,
+      "rate": 29.714284896850586,
+      "duration": 1.7500000481422144
+    },
+    "w08/normal/prone_pose": {
+      "frames": 1,
+      "rate": 30.0,
+      "duration": 0.0
+    },
+    "w08/normal/prone_equip": {
+      "frames": 70,
+      "rate": 60.0,
+      "duration": 1.15
+    },
+    "w08/normal/prone_equip_special": {
+      "frames": 66,
+      "rate": 59.999996185302734,
+      "duration": 1.0833334022098162
+    },
+    "w09/normal/prone_attack1": {
+      "frames": 109,
+      "rate": 60.0,
+      "duration": 1.8
+    },
+    "w09/normal/prone_attack2": {
+      "frames": 105,
+      "rate": 60.0,
+      "duration": 1.7333333333333334
+    },
+    "w09/normal/prone_attack3": {
+      "frames": 141,
+      "rate": 60.000003814697266,
+      "duration": 2.3333331849840047
+    },
+    "w09/normal/prone_pose": {
+      "frames": 3,
+      "rate": 59.999996185302734,
+      "duration": 0.033333335452609726
+    },
+    "w09/normal/prone_equip": {
+      "frames": 81,
+      "rate": 60.0,
+      "duration": 1.3333333333333333
+    },
+    "w09/normal/prone_equip_special": {
+      "frames": 71,
+      "rate": 60.000003814697266,
+      "duration": 1.1666665924920023
+    },
+    "w10/normal/prone_attack1": {
+      "frames": 38,
+      "rate": 29.600000381469727,
+      "duration": 1.2499999838906368
+    },
+    "w10/normal/prone_attack2": {
+      "frames": 45,
+      "rate": 30.0,
+      "duration": 1.4666666666666666
+    },
+    "w10/normal/prone_attack3": {
+      "frames": 56,
+      "rate": 30.0,
+      "duration": 1.8333333333333333
+    },
+    "w10/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w10/normal/prone_equip": {
+      "frames": 29,
+      "rate": 30.545454025268555,
+      "duration": 0.9166666822774072
+    },
+    "w10/normal/prone_inspect": {
+      "frames": 340,
+      "rate": 30.0,
+      "duration": 11.3
+    },
+    "medical_box/normal/medical_start": {
+      "frames": 121,
+      "rate": 30.0,
+      "duration": 4.0
+    },
+    "medical_box/normal/medical_loop": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "medical_box/normal/medical_end": {
+      "frames": 21,
+      "rate": 20.0,
+      "duration": 1.0
+    },
+    "medical_box/normal/prone_medical_start": {
+      "frames": 121,
+      "rate": 30.0,
+      "duration": 4.0
+    },
+    "medical_box/normal/prone_medical_loop": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "medical_box/normal/prone_medical_end": {
+      "frames": 26,
+      "rate": 25.0,
+      "duration": 1.0
+    },
+    "strong_injector/normal/medical_start": {
+      "frames": 28,
+      "rate": 30.0,
+      "duration": 0.9
+    },
+    "strong_injector/normal/medical_loop": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "strong_injector/normal/medical_end": {
+      "frames": 21,
+      "rate": 20.0,
+      "duration": 1.0
+    },
+    "strong_injector/normal/prone_medical_start": {
+      "frames": 28,
+      "rate": 30.0,
+      "duration": 0.9
+    },
+    "strong_injector/normal/prone_medical_loop": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "strong_injector/normal/prone_medical_end": {
+      "frames": 21,
+      "rate": 20.0,
+      "duration": 1.0
+    },
+    "field_first_aid_kit/normal/medical_start": {
+      "frames": 181,
+      "rate": 30.0,
+      "duration": 6.0
+    },
+    "field_first_aid_kit/normal/medical_loop": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "field_first_aid_kit/normal/medical_end": {
+      "frames": 21,
+      "rate": 20.0,
+      "duration": 1.0
+    },
+    "field_first_aid_kit/normal/prone_medical_start": {
+      "frames": 181,
+      "rate": 30.0,
+      "duration": 6.0
+    },
+    "field_first_aid_kit/normal/prone_medical_loop": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "field_first_aid_kit/normal/prone_medical_end": {
+      "frames": 26,
+      "rate": 25.0,
+      "duration": 1.0
+    },
+    "battlefield_medical_box/normal/medical_start": {
+      "frames": 28,
+      "rate": 30.0,
+      "duration": 0.9
+    },
+    "battlefield_medical_box/normal/medical_loop": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "battlefield_medical_box/normal/medical_end": {
+      "frames": 21,
+      "rate": 20.0,
+      "duration": 1.0
+    },
+    "battlefield_medical_box/normal/prone_medical_start": {
+      "frames": 28,
+      "rate": 30.0,
+      "duration": 0.9
+    },
+    "battlefield_medical_box/normal/prone_medical_loop": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "battlefield_medical_box/normal/prone_medical_end": {
+      "frames": 21,
+      "rate": 20.0,
+      "duration": 1.0
+    },
+    "w11/normal/equip": {
+      "frames": 96,
+      "rate": 60.0,
+      "duration": 1.5833333333333333
+    },
+    "w11/normal/attack1": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w11/normal/prone_attack1": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w11/normal/attack2": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w11/normal/prone_attack2": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w11/normal/attack3": {
+      "frames": 76,
+      "rate": 30.0,
+      "duration": 2.5
+    },
+    "w11/normal/prone_attack3": {
+      "frames": 83,
+      "rate": 29.81818199157715,
+      "duration": 2.74999998400851
+    },
+    "w11/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w11/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w11/normal/prone_equip": {
+      "frames": 48,
+      "rate": 29.6842098236084,
+      "duration": 1.5833333708152149
+    },
+    "w11/normal/equip_special": {
+      "frames": 61,
+      "rate": 60.0,
+      "duration": 1.0
+    },
+    "w11/normal/prone_equip_special": {
+      "frames": 31,
+      "rate": 30.0,
+      "duration": 1.0
+    },
+    "w12/normal/equip": {
+      "frames": 30,
+      "rate": 30.0,
+      "duration": 0.9666666666666667
+    },
+    "w12/normal/attack1": {
+      "frames": 76,
+      "rate": 60.0,
+      "duration": 1.25
+    },
+    "w12/normal/prone_attack1": {
+      "frames": 76,
+      "rate": 60.0,
+      "duration": 1.25
+    },
+    "w12/normal/attack2": {
+      "frames": 76,
+      "rate": 60.0,
+      "duration": 1.25
+    },
+    "w12/normal/prone_attack2": {
+      "frames": 76,
+      "rate": 60.0,
+      "duration": 1.25
+    },
+    "w12/normal/idle_pose": {
+      "frames": 11,
+      "rate": 60.0,
+      "duration": 0.16666666666666666
+    },
+    "w12/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w12/normal/prone_equip": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "w13/normal/equip": {
+      "frames": 16,
+      "rate": 30.0,
+      "duration": 0.5
+    },
+    "w13/normal/attack1": {
+      "frames": 46,
+      "rate": 30.62381935119629,
+      "duration": 1.4694444048254263
+    },
+    "w13/normal/prone_attack1": {
+      "frames": 46,
+      "rate": 30.0,
+      "duration": 1.5
+    },
+    "w13/normal/attack2": {
+      "frames": 46,
+      "rate": 30.434785842895508,
+      "duration": 1.478571271448736
+    },
+    "w13/normal/prone_attack2": {
+      "frames": 46,
+      "rate": 30.0,
+      "duration": 1.5
+    },
+    "w13/normal/idle_pose": {
+      "frames": 3,
+      "rate": 59.999996185302734,
+      "duration": 0.033333335452609726
+    },
+    "w13/normal/prone_pose": {
+      "frames": 61,
+      "rate": 30.0,
+      "duration": 2.0
+    },
+    "w13/normal/prone_equip": {
+      "frames": 19,
+      "rate": 29.999998092651367,
+      "duration": 0.6000000381469751
+    },
+    "w14/normal/equip": {
+      "frames": 76,
+      "rate": 60.0,
+      "duration": 1.25
+    },
+    "w14/normal/prone_equip": {
+      "frames": 76,
+      "rate": 60.0,
+      "duration": 1.25
+    },
+    "w14/normal/attack1": {
+      "frames": 124,
+      "rate": 60.0,
+      "duration": 2.05
+    },
+    "w14/normal/prone_attack1": {
+      "frames": 62,
+      "rate": 29.7560977935791,
+      "duration": 2.0499999839751446
+    },
+    "w14/normal/attack2": {
+      "frames": 131,
+      "rate": 59.999996185302734,
+      "duration": 2.1666668044196324
+    },
+    "w14/normal/prone_attack2": {
+      "frames": 66,
+      "rate": 29.999998092651367,
+      "duration": 2.1666668044196324
+    },
+    "w14/normal/attack3": {
+      "frames": 216,
+      "rate": 60.0,
+      "duration": 3.5833333333333335
+    },
+    "w14/normal/prone_attack3": {
+      "frames": 108,
+      "rate": 29.86046600341797,
+      "duration": 3.5833332268743656
+    },
+    "w14/normal/equip_special": {
+      "frames": 81,
+      "rate": 60.0,
+      "duration": 1.3333333333333333
+    },
+    "w14/normal/prone_equip_special": {
+      "frames": 81,
+      "rate": 60.0,
+      "duration": 1.3333333333333333
+    },
+    "w14/normal/idle_pose": {
+      "frames": 51,
+      "rate": 30.0,
+      "duration": 1.6666666666666667
+    },
+    "w14/normal/prone_pose": {
+      "frames": 51,
+      "rate": 30.0,
+      "duration": 1.6666666666666667
+    },
+    "w15/normal/equip": {
+      "frames": 66,
+      "rate": 59.999996185302734,
+      "duration": 1.0833334022098162
+    },
+    "w15/normal/prone_equip": {
+      "frames": 67,
+      "rate": 60.0,
+      "duration": 1.1
+    },
+    "w15/normal/attack1": {
+      "frames": 150,
+      "rate": 60.0,
+      "duration": 2.4833333333333334
+    },
+    "w15/normal/prone_attack1": {
+      "frames": 150,
+      "rate": 60.0,
+      "duration": 2.4833333333333334
+    },
+    "w15/normal/attack2": {
+      "frames": 128,
+      "rate": 60.000003814697266,
+      "duration": 2.116666532092633
+    },
+    "w15/normal/prone_attack2": {
+      "frames": 128,
+      "rate": 60.000003814697266,
+      "duration": 2.116666532092633
+    },
+    "w15/normal/attack3": {
+      "frames": 122,
+      "rate": 60.0,
+      "duration": 2.0166666666666666
+    },
+    "w15/normal/prone_attack3": {
+      "frames": 122,
+      "rate": 60.0,
+      "duration": 2.0166666666666666
+    },
+    "w15/normal/equip_special": {
+      "frames": 83,
+      "rate": 60.0,
+      "duration": 1.3666666666666667
+    },
+    "w15/normal/prone_equip_special": {
+      "frames": 83,
+      "rate": 60.0,
+      "duration": 1.3666666666666667
+    },
+    "w15/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w15/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w16/normal/equip": {
+      "frames": 32,
+      "rate": 30.0,
+      "duration": 1.0333333333333334
+    },
+    "w16/normal/prone_equip": {
+      "frames": 32,
+      "rate": 30.0,
+      "duration": 1.0333333333333334
+    },
+    "w16/normal/attack1": {
+      "frames": 101,
+      "rate": 60.0,
+      "duration": 1.6666666666666667
+    },
+    "w16/normal/prone_attack1": {
+      "frames": 51,
+      "rate": 30.0,
+      "duration": 1.6666666666666667
+    },
+    "w16/normal/attack2": {
+      "frames": 63,
+      "rate": 30.0,
+      "duration": 2.066666666666667
+    },
+    "w16/normal/prone_attack2": {
+      "frames": 63,
+      "rate": 30.0,
+      "duration": 2.066666666666667
+    },
+    "w16/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w16/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w17/normal/equip": {
+      "frames": 32,
+      "rate": 30.0,
+      "duration": 1.0333333333333334
+    },
+    "w17/normal/prone_equip": {
+      "frames": 32,
+      "rate": 30.0,
+      "duration": 1.0333333333333334
+    },
+    "w17/normal/attack1": {
+      "frames": 101,
+      "rate": 60.0,
+      "duration": 1.6666666666666667
+    },
+    "w17/normal/prone_attack1": {
+      "frames": 51,
+      "rate": 30.0,
+      "duration": 1.6666666666666667
+    },
+    "w17/normal/attack2": {
+      "frames": 63,
+      "rate": 30.0,
+      "duration": 2.066666666666667
+    },
+    "w17/normal/prone_attack2": {
+      "frames": 63,
+      "rate": 30.0,
+      "duration": 2.066666666666667
+    },
+    "w17/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w17/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w18/normal/equip": {
+      "frames": 32,
+      "rate": 30.0,
+      "duration": 1.0333333333333334
+    },
+    "w18/normal/prone_equip": {
+      "frames": 32,
+      "rate": 30.0,
+      "duration": 1.0333333333333334
+    },
+    "w18/normal/attack1": {
+      "frames": 101,
+      "rate": 60.0,
+      "duration": 1.6666666666666667
+    },
+    "w18/normal/prone_attack1": {
+      "frames": 51,
+      "rate": 30.0,
+      "duration": 1.6666666666666667
+    },
+    "w18/normal/attack2": {
+      "frames": 63,
+      "rate": 30.0,
+      "duration": 2.066666666666667
+    },
+    "w18/normal/prone_attack2": {
+      "frames": 63,
+      "rate": 30.0,
+      "duration": 2.066666666666667
+    },
+    "w18/normal/attack3": {
+      "frames": 113,
+      "rate": 60.0,
+      "duration": 1.8666666666666667
+    },
+    "w18/normal/prone_attack3": {
+      "frames": 57,
+      "rate": 30.0,
+      "duration": 1.8666666666666667
+    },
+    "w18/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w18/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w19/normal/equip": {
+      "frames": 32,
+      "rate": 30.0,
+      "duration": 1.0333333333333334
+    },
+    "w19/normal/prone_equip": {
+      "frames": 32,
+      "rate": 30.0,
+      "duration": 1.0333333333333334
+    },
+    "w19/normal/attack1": {
+      "frames": 101,
+      "rate": 60.0,
+      "duration": 1.6666666666666667
+    },
+    "w19/normal/prone_attack1": {
+      "frames": 51,
+      "rate": 30.0,
+      "duration": 1.6666666666666667
+    },
+    "w19/normal/attack2": {
+      "frames": 63,
+      "rate": 30.0,
+      "duration": 2.066666666666667
+    },
+    "w19/normal/prone_attack2": {
+      "frames": 63,
+      "rate": 30.0,
+      "duration": 2.066666666666667
+    },
+    "w19/normal/attack3": {
+      "frames": 113,
+      "rate": 60.0,
+      "duration": 1.8666666666666667
+    },
+    "w19/normal/prone_attack3": {
+      "frames": 57,
+      "rate": 30.0,
+      "duration": 1.8666666666666667
+    },
+    "w19/normal/idle_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    },
+    "w19/normal/prone_pose": {
+      "frames": 2,
+      "rate": 29.999998092651367,
+      "duration": 0.033333335452609726
+    }
+  },
+  "thirdPersonKnifeBones": {
+    "w01": {
+      "clips": {
+        "equip_special": {
+          "frames": 89,
+          "rate": 60.0
+        }
+      }
+    },
+    "w06": {
+      "clips": {
+        "sheathed_equip": {
+          "frames": 106,
+          "rate": 60.0
+        },
+        "sheathed_attack1": {
+          "frames": 106,
+          "rate": 30.0
+        },
+        "equip": {
+          "frames": 79,
+          "rate": 60.000003814697266
+        },
+        "idle": {
+          "frames": 101,
+          "rate": 30.0
+        }
+      },
+      "fallbacks": {
+        "sheathed": {
+          "attack3": "idle"
+        }
+      }
+    }
+  }
+}

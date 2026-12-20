@@ -1,0 +1,52 @@
+{
+  "format": "RBG1",
+  "source": {
+    "file": "02_动作/01_重塑专属/第一人称手部/重塑_待机_姿势_第一人称手部__03693b93_56ca.psa",
+    "sha256": "689092f88f0754d96948bfdfb693396a8390be65d719a20301b9411af1265c64"
+  },
+  "frame": 0,
+  "units": "meters",
+  "method": "Euclidean world-space distance from source wrist to middle-finger root; finger tracks are not rendered.",
+  "right": {
+    "palmLength": 0.07732908731869483,
+    "wristBone": "RightHand",
+    "palmBone": "RightHandMiddle1",
+    "wristPosition": [
+      -0.21342259012730014,
+      1.409471988459244,
+      0.2832889618129152
+    ],
+    "palmPosition": [
+      -0.21262961200149894,
+      1.4734484887143546,
+      0.3267189784643298
+    ],
+    "palmOffset": [
+      -0.07459682619381754,
+      -0.012100303744831217,
+      0.016391689679038993
+    ]
+  },
+  "rightPalmLengthMeters": 0.07732908731869483,
+  "left": {
+    "palmLength": 0.0773291790783764,
+    "wristBone": "LeftHand",
+    "palmBone": "LeftHandMiddle1",
+    "wristPosition": [
+      0.2094226663038124,
+      1.4252128557180352,
+      0.3506689592934651
+    ],
+    "palmPosition": [
+      0.18205067785840884,
+      1.4730274889992723,
+      0.4049307048391174
+    ],
+    "palmOffset": [
+      0.07459682722243069,
+      0.012100310576002582,
+      -0.016391872733009683
+    ]
+  },
+  "leftPalmLengthMeters": 0.0773291790783764
+}

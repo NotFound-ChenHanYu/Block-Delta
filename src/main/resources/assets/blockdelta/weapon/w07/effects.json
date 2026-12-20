@@ -1,0 +1,76 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "pearl",
+      "scalars": {
+        "ClearCoatNormalUVScale": 9.0,
+        "FritillariaMetallic_HD": 0.55,
+        "AnisotropyExp": 500.0,
+        "Fritillaria_Change Multiplier": 2.0,
+        "ClearcoatNormal Influence": 0.6,
+        "Roughness  Strength(Fritillaria": 0.3,
+        "FritillariaNoise Influence": 1.0,
+        "Specularity": 0.5,
+        "FritillariaRoughness_HD": 0.25,
+        "AnisotropyNormalFaltness": -2.0,
+        "AnisotropyIntensity": 0.3,
+        "ClearCoatNormalFlatness": 0.8,
+        "Fritillaria_Color_inrnsity": 0.8,
+        "Anisotropy": 0.1,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "AnisotropyLightVector": [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "Random Direction": [
+          0.119538,
+          0.262251,
+          1.0,
+          1.0
+        ],
+        "FritillariaColor": [
+          0.890625,
+          0.96437573,
+          1.0,
+          1.0
+        ],
+        "FritillariaColorPosition": [
+          0.7186415,
+          0.721056,
+          0.9322917,
+          1.0
+        ]
+      },
+      "textures": {
+        "MaskMap": {},
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern",
+        "noise_pattern": "noise_pattern"
+      },
+      "baseAlphaIsOpacity": false
+    },
+    "screen": {
+      "profile": "screen",
+      "scalars": {
+        "ScreenEmissiveStr": 0
+      },
+      "vectors": {},
+      "textures": {},
+      "placeholder": true
+    }
+  },
+  "clips": {}
+}

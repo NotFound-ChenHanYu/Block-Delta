@@ -1,0 +1,52 @@
+{
+  "format": "RBG1",
+  "source": {
+    "file": "02_动作/01_专属动作/第一人称手部/怜悯_待机_循环_第一人称手部__1436fc9f66.psa",
+    "sha256": "58b89ca43fea73c6eff92ed1102ca0214876d2318aabf8ae5b9585e7c32da477"
+  },
+  "frame": 0,
+  "units": "meters",
+  "method": "Euclidean world-space distance from source wrist to middle-finger root; finger tracks are not rendered.",
+  "right": {
+    "palmLength": 0.07732912058255603,
+    "wristBone": "RightHand",
+    "palmBone": "RightHandMiddle1",
+    "wristPosition": [
+      -0.26451381883856434,
+      1.3963773218353328,
+      0.2802904017847377
+    ],
+    "palmPosition": [
+      -0.26854072319646116,
+      1.465952352044647,
+      0.31379998403723486
+    ],
+    "palmOffset": [
+      -0.07459686910918722,
+      -0.012100256061183617,
+      0.01639163722693268
+    ]
+  },
+  "rightPalmLengthMeters": 0.07732912058255603,
+  "left": {
+    "palmLength": 0.07732913963307952,
+    "wristBone": "LeftHand",
+    "palmBone": "LeftHandMiddle1",
+    "wristPosition": [
+      0.22194632887955335,
+      1.4266111594193318,
+      0.3462556438711868
+    ],
+    "palmPosition": [
+      0.19450307865326677,
+      1.4847410197566464,
+      0.389239166185837
+    ],
+    "palmOffset": [
+      0.07459677953873779,
+      0.012100407135538616,
+      -0.016391834586005002
+    ]
+  },
+  "leftPalmLengthMeters": 0.07732913963307952
+}

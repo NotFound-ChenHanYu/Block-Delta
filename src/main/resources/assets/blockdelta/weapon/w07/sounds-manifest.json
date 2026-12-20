@@ -1,0 +1,69 @@
+{
+  "formatVersion": 1,
+  "events": {
+    "e01": {
+      "soundEvent": "blockdelta:weapon.w07.e01",
+      "sampleIds": [
+        "372286599"
+      ]
+    },
+    "e02": {
+      "soundEvent": "blockdelta:weapon.w07.e02",
+      "sampleIds": [
+        "458683288",
+        "803766633",
+        "838865612"
+      ]
+    },
+    "e03": {
+      "soundEvent": "blockdelta:weapon.w07.e03",
+      "sampleIds": [
+        "285226086",
+        "519918620",
+        "1018189610"
+      ]
+    },
+    "e04": {
+      "soundEvent": "blockdelta:weapon.w07.e04",
+      "sampleIds": [
+        "502113543",
+        "723066144",
+        "935740478"
+      ]
+    },
+    "e05": {
+      "soundEvent": "blockdelta:weapon.w07.e05",
+      "sampleIds": [
+        "265881124",
+        "617213867",
+        "910178700"
+      ]
+    },
+    "e06": {
+      "soundEvent": "blockdelta:weapon.w07.e06",
+      "sampleIds": [
+        "102979761",
+        "408252210",
+        "453232987"
+      ]
+    },
+    "e07": {
+      "soundEvent": "blockdelta:weapon.w07.e07",
+      "sampleIds": [
+        "238509124",
+        "425270869",
+        "724067915"
+      ]
+    },
+    "e08": {
+      "soundEvent": "blockdelta:weapon.w07.e08",
+      "sampleIds": [
+        "11288570",
+        "259550184",
+        "310748405",
+        "544717301",
+        "873824132"
+      ]
+    }
+  }
+}

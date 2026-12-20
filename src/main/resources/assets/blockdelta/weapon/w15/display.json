@@ -1,0 +1,15 @@
+{
+  "direction": [
+    0,
+    0,
+    1
+  ],
+  "front": [
+    1,
+    0,
+    0
+  ],
+  "excludeMaterials": [
+    "motion_blur"
+  ]
+}

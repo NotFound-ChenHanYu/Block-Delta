@@ -1,0 +1,83 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "ocean",
+      "scalars": {
+        "AnisotropyExp": 500.0,
+        "[Iridescence]Exp": 5.0,
+        "[Iridescence]Contrast": 0.3,
+        "Metallic": 0.8,
+        "Roughness": 0.05,
+        "Clear Coat Roughness": 0.01,
+        "BottomNormalUVScale": 5.0,
+        "BottomNormalFlatness": 0.8,
+        "HandleMetallic": 0.9,
+        "HandleRoughness": 0.15,
+        "AnisotropyNormalFaltness": -2.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "[Iridescence]Color": [
+          0.578506,
+          0.800037,
+          1.0,
+          1.0
+        ],
+        "AnisotropyColor": [
+          0.167561,
+          0.227724,
+          0.719494,
+          0.3
+        ],
+        "AnisotropyLightVector": [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "[Iridescence]Position": [
+          0.500712,
+          0.529379,
+          0.740327,
+          1.0
+        ],
+        "HandleColor": [
+          0.537336,
+          0.849307,
+          1.0,
+          1.0
+        ],
+        "HandlePosition": [
+          0.76488,
+          0.920151,
+          1.0,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern"
+      },
+      "baseAlphaIsOpacity": false
+    },
+    "screen": {
+      "profile": "screen",
+      "scalars": {
+        "ScreenEmissiveStr": 0
+      },
+      "vectors": {},
+      "textures": {},
+      "placeholder": true
+    }
+  },
+  "clips": {}
+}

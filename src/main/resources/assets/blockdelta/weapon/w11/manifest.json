@@ -1,0 +1,315 @@
+{
+  "name": "影锋",
+  "weapon_id": 18100000012,
+  "skin_id": 28101250012,
+  "format": {
+    "model": "RBM1",
+    "animations": "RBA1",
+    "hands": "RBH2",
+    "endianness": "big",
+    "matrix_order": "column_major"
+  },
+  "models": [
+    {
+      "file": "first_person.bin",
+      "primitives": [
+        {
+          "material": "blade",
+          "vertices": 5127,
+          "triangles": 4606
+        }
+      ]
+    },
+    {
+      "file": "world.bin",
+      "primitives": [
+        {
+          "material": "blade",
+          "vertices": 112,
+          "triangles": 64
+        }
+      ]
+    }
+  ],
+  "animations": {
+    "file": "animations.bin",
+    "clips": [
+      {
+        "name": "idle",
+        "fps": 0.27272727272727276,
+        "frames": 2,
+        "last_frame_seconds": 3.666666666666666
+      },
+      {
+        "name": "equip",
+        "fps": 60.0,
+        "frames": 96,
+        "last_frame_seconds": 1.5833333333333333
+      },
+      {
+        "name": "equip_special",
+        "fps": 30.0,
+        "frames": 31,
+        "last_frame_seconds": 1.0
+      },
+      {
+        "name": "attack1",
+        "fps": 60.0,
+        "frames": 121,
+        "last_frame_seconds": 2.0
+      },
+      {
+        "name": "attack2",
+        "fps": 60.0,
+        "frames": 121,
+        "last_frame_seconds": 2.0
+      },
+      {
+        "name": "attack3",
+        "fps": 60.0,
+        "frames": 151,
+        "last_frame_seconds": 2.5
+      },
+      {
+        "name": "inspect",
+        "fps": 60.000003814697266,
+        "frames": 501,
+        "last_frame_seconds": 8.333332803514303
+      },
+      {
+        "name": "inspect_special",
+        "fps": 29.999998092651367,
+        "frames": 246,
+        "last_frame_seconds": 8.166667185889382
+      },
+      {
+        "name": "walk",
+        "fps": 0.27272727272727276,
+        "frames": 2,
+        "last_frame_seconds": 3.666666666666666
+      },
+      {
+        "name": "run",
+        "fps": 0.33802819587814975,
+        "frames": 2,
+        "last_frame_seconds": 2.958333098226142
+      },
+      {
+        "name": "sprint",
+        "fps": 0.4687499701976776,
+        "frames": 2,
+        "last_frame_seconds": 2.1333334689670225
+      },
+      {
+        "name": "sprint_enter",
+        "fps": 3.749999761581421,
+        "frames": 2,
+        "last_frame_seconds": 0.2666666836208778
+      },
+      {
+        "name": "sprint_exit",
+        "fps": 1.5789473684210527,
+        "frames": 2,
+        "last_frame_seconds": 0.6333333333333333
+      }
+    ]
+  },
+  "hands": {
+    "file": "hands.bin",
+    "clips": [
+      {
+        "name": "idle",
+        "fps": 30.0,
+        "frames": 111,
+        "last_frame_seconds": 3.6666666666666665
+      },
+      {
+        "name": "equip",
+        "fps": 29.6842098236084,
+        "frames": 48,
+        "last_frame_seconds": 1.5833333708152149
+      },
+      {
+        "name": "equip_special",
+        "fps": 60.0,
+        "frames": 61,
+        "last_frame_seconds": 1.0
+      },
+      {
+        "name": "attack1",
+        "fps": 30.0,
+        "frames": 61,
+        "last_frame_seconds": 2.0
+      },
+      {
+        "name": "attack2",
+        "fps": 60.0,
+        "frames": 121,
+        "last_frame_seconds": 2.0
+      },
+      {
+        "name": "attack3",
+        "fps": 60.0,
+        "frames": 151,
+        "last_frame_seconds": 2.5
+      },
+      {
+        "name": "inspect",
+        "fps": 60.000003814697266,
+        "frames": 501,
+        "last_frame_seconds": 8.333332803514303
+      },
+      {
+        "name": "inspect_special",
+        "fps": 29.999998092651367,
+        "frames": 246,
+        "last_frame_seconds": 8.166667185889382
+      },
+      {
+        "name": "walk",
+        "fps": 30.0,
+        "frames": 111,
+        "last_frame_seconds": 3.6666666666666665
+      },
+      {
+        "name": "run",
+        "fps": 24.000001907348633,
+        "frames": 72,
+        "last_frame_seconds": 2.958333098226142
+      },
+      {
+        "name": "sprint",
+        "fps": 29.999998092651367,
+        "frames": 65,
+        "last_frame_seconds": 2.1333334689670225
+      },
+      {
+        "name": "sprint_enter",
+        "fps": 29.999998092651367,
+        "frames": 9,
+        "last_frame_seconds": 0.2666666836208778
+      },
+      {
+        "name": "sprint_exit",
+        "fps": 30.0,
+        "frames": 20,
+        "last_frame_seconds": 0.6333333333333333
+      },
+      {
+        "name": "prone_idle",
+        "fps": 30.0,
+        "frames": 6,
+        "last_frame_seconds": 0.16666666666666666
+      },
+      {
+        "name": "prone_f",
+        "fps": 30.0,
+        "frames": 34,
+        "last_frame_seconds": 1.1
+      },
+      {
+        "name": "prone_b",
+        "fps": 29.999998092651367,
+        "frames": 37,
+        "last_frame_seconds": 1.2000000762939502
+      },
+      {
+        "name": "prone_l",
+        "fps": 30.0,
+        "frames": 27,
+        "last_frame_seconds": 0.8666666666666667
+      },
+      {
+        "name": "prone_r",
+        "fps": 30.0,
+        "frames": 27,
+        "last_frame_seconds": 0.8666666666666667
+      },
+      {
+        "name": "swim_idle",
+        "fps": 30.0,
+        "frames": 58,
+        "last_frame_seconds": 1.9
+      },
+      {
+        "name": "swim_f",
+        "fps": 30.0,
+        "frames": 41,
+        "last_frame_seconds": 1.3333333333333333
+      },
+      {
+        "name": "swim_b",
+        "fps": 29.999998092651367,
+        "frames": 37,
+        "last_frame_seconds": 1.2000000762939502
+      },
+      {
+        "name": "swim_l",
+        "fps": 30.0,
+        "frames": 39,
+        "last_frame_seconds": 1.2666666666666666
+      },
+      {
+        "name": "swim_r",
+        "fps": 30.0,
+        "frames": 39,
+        "last_frame_seconds": 1.2666666666666666
+      },
+      {
+        "name": "swim_up",
+        "fps": 30.000001907348633,
+        "frames": 40,
+        "last_frame_seconds": 1.299999917348231
+      },
+      {
+        "name": "swim_down",
+        "fps": 30.000001907348633,
+        "frames": 44,
+        "last_frame_seconds": 1.43333324220446
+      },
+      {
+        "name": "swim_sprint",
+        "fps": 29.999998092651367,
+        "frames": 33,
+        "last_frame_seconds": 1.0666667344835112
+      }
+    ]
+  },
+  "bone_mapping": [
+    {
+      "index": 0,
+      "name": "Root",
+      "parent": -1
+    },
+    {
+      "index": 1,
+      "name": "b_IK_hand_Root",
+      "parent": 0
+    },
+    {
+      "index": 2,
+      "name": "b_IK_Gun",
+      "parent": 1
+    },
+    {
+      "index": 3,
+      "name": "S_root",
+      "parent": 2
+    },
+    {
+      "index": 4,
+      "name": "Bone001",
+      "parent": 3
+    },
+    {
+      "index": 5,
+      "name": "Bone002",
+      "parent": 4
+    },
+    {
+      "index": 6,
+      "name": "Bone003",
+      "parent": 4
+    }
+  ]
+}

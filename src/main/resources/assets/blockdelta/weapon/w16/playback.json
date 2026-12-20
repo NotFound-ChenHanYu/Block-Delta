@@ -1,0 +1,203 @@
+{
+  "formatVersion": 1,
+  "weaponFov": 85.0,
+  "fireInterval": 0.5,
+  "equipTime": 0.26600000262260437,
+  "comboInputBufferLifetime": 0.5,
+  "userOverride": {
+    "specialEquipProbability": 0,
+    "specialInspectProbability": 0,
+    "finishBlendDuration": 0.2
+  },
+  "locomotion": {
+    "absoluteTracks": false,
+    "idleLoop": true,
+    "idleProceduralMotion": false
+  },
+  "clips": {
+    "idle": {
+      "duration": 0.033333335452609726,
+      "frames": 33,
+      "fps": 959.9999389648438,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.016666667726304863,
+      "soundMarkers": []
+    },
+    "idle_pose": {
+      "duration": 0.033333335452609726,
+      "frames": 33,
+      "fps": 959.9999389648438,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.016666667726304863,
+      "soundMarkers": []
+    },
+    "equip": {
+      "duration": 0.6991870414343674,
+      "frames": 43,
+      "fps": 60.06976318359375,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.3495935207171837,
+      "soundMarkers": [
+        {
+          "start": 0.0001,
+          "end": 0.69581604,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.69581604,
+          "event": "e02"
+        }
+      ]
+    },
+    "inspect": {
+      "duration": 5.366666666666666,
+      "frames": 323,
+      "fps": 60.0,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 2.683333333333333,
+      "soundMarkers": [
+        {
+          "start": 0.056513,
+          "end": 5.3184094,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 5.2618966,
+          "event": "e01"
+        }
+      ]
+    },
+    "attack1": {
+      "duration": 1.6666666666666667,
+      "frames": 101,
+      "fps": 60.0,
+      "rateScale": 1,
+      "blendIn": 0.02,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.8333333333333334,
+      "soundMarkers": [
+        {
+          "start": 0.0001,
+          "end": 0.5930477,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.5930477,
+          "event": "e05"
+        },
+        {
+          "start": 0.61141086,
+          "end": 1.5551229,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.94371194,
+          "event": "e03"
+        }
+      ]
+    },
+    "attack2": {
+      "duration": 2.066666666666667,
+      "frames": 125,
+      "fps": 60.0,
+      "rateScale": 1,
+      "blendIn": 0.02,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.0333333333333334,
+      "soundMarkers": [
+        {
+          "start": 0.02322445,
+          "end": 0.76105064,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 0.73782617,
+          "event": "e06"
+        },
+        {
+          "start": 0.7973728,
+          "end": 1.9744877,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true,
+          "duration": 1.1771148,
+          "event": "e04"
+        }
+      ]
+    },
+    "walk": {
+      "duration": 4.074074074074074,
+      "frames": 111,
+      "fps": 27.0,
+      "rateScale": 0.9,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 2.037037037037037,
+      "soundMarkers": []
+    },
+    "run": {
+      "duration": 2.958333098226142,
+      "frames": 72,
+      "fps": 24.000001907348633,
+      "rateScale": 0.8,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.479166549113071,
+      "soundMarkers": []
+    },
+    "sprint": {
+      "duration": 2.1333334689670225,
+      "frames": 65,
+      "fps": 29.999998092651367,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 1.0666667344835112,
+      "soundMarkers": []
+    },
+    "sprint_enter": {
+      "duration": 0.2666666836208778,
+      "frames": 9,
+      "fps": 29.999998092651367,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.1333333418104389,
+      "soundMarkers": []
+    },
+    "sprint_exit": {
+      "duration": 0.6333333333333333,
+      "frames": 20,
+      "fps": 30.0,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.31666666666666665,
+      "soundMarkers": []
+    },
+    "movement_reference": {
+      "duration": 0.16666666666666666,
+      "frames": 6,
+      "fps": 30.0,
+      "rateScale": 1,
+      "blendIn": 0.2,
+      "blendOut": 0.2,
+      "recoveryStart": 0,
+      "restartStart": 0.08333333333333333,
+      "soundMarkers": []
+    }
+  }
+}

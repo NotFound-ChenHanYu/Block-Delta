@@ -1,0 +1,690 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "surface",
+      "scalars": {
+        "GemMetallic": 1.0,
+        "GemRoughness": 0.1,
+        "Tiling": 1.0,
+        "DetailStrength": 1.0,
+        "ScanSpeed": 0.25,
+        "ScanPower": 3.0,
+        "BreathSpeed": 0.5,
+        "BreathScale": 0.5,
+        "InnerNoise": 1.0,
+        "Breath": 0.2,
+        "Max": 1.294343,
+        "Speed": 1.0,
+        "BloodTiling": 6.0,
+        "GolbalTiling": 1.0,
+        "GlobalNoise": 0.222222,
+        "GlobalNoiseTiling": 1.0,
+        "Intensity": 1.0,
+        "LiveTime": 1.0,
+        "ScanRange": 0.5,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "DarkColor": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "LightColor": [
+          1.0,
+          0.040412,
+          0.0,
+          1.0
+        ],
+        "ScanColor": [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "textures": {
+        "UniqueMap": {},
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern"
+      },
+      "baseAlphaIsOpacity": false
+    },
+    "sheath": {
+      "profile": "surface",
+      "scalars": {
+        "GemMetallic": 1.0,
+        "GemRoughness": 0.1,
+        "Tiling": 1.0,
+        "DetailStrength": 1.0,
+        "ScanSpeed": 0.25,
+        "ScanPower": 3.0,
+        "BreathSpeed": 0.5,
+        "BreathScale": 0.5,
+        "InnerNoise": 1.0,
+        "Breath": 0.2,
+        "Max": 1.294343,
+        "Speed": 1.0,
+        "BloodTiling": 6.0,
+        "GolbalTiling": 1.0,
+        "GlobalNoise": 0.222222,
+        "GlobalNoiseTiling": 1.0,
+        "Intensity": 1.0,
+        "LiveTime": 1.0,
+        "ScanRange": 0.5,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "DarkColor": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "LightColor": [
+          1.0,
+          0.040412,
+          0.0,
+          1.0
+        ],
+        "ScanColor": [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "textures": {
+        "UniqueMap": {},
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "sheath_blade",
+        "normal": "sheath_normal",
+        "mra": "sheath_mra",
+        "special_mask": "sheath_special_mask",
+        "energy_pattern": "sheath_energy_pattern"
+      },
+      "baseAlphaIsOpacity": false
+    },
+    "detail": {
+      "profile": "blood",
+      "scalars": {
+        "GemMetallic": 1.0,
+        "GemRoughness": 0.1,
+        "Tiling": 5.0,
+        "DetailStrength": 2.0,
+        "ScanSpeed": 0.1,
+        "ScanPower": 20.0,
+        "BreathSpeed": 0.3,
+        "BreathScale": 0.5,
+        "InnerNoise": 2.0,
+        "Breath": 0.5,
+        "Max": 1.0,
+        "Speed": 1.0,
+        "BloodTiling": 4.0,
+        "GolbalTiling": 2.0,
+        "GlobalNoise": 0.222222,
+        "GlobalNoiseTiling": 1.0,
+        "Intensity": 10.0,
+        "LiveTime": 1.0,
+        "ScanRange": 0.5,
+        "BreathOffset": 0.3,
+        "Min": 0.1,
+        "Anisotropy": 0.0,
+        "ScanOffset": 0.0,
+        "RefractionDepthBias": 0.0,
+        "AttackPulse": 1.0
+      },
+      "vectors": {
+        "DarkColor": [
+          0.1,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "LightColor": [
+          0.5,
+          0.01,
+          0.01,
+          1.0
+        ],
+        "ScanColor": [
+          3.0,
+          0.12,
+          0.12,
+          1.0
+        ]
+      },
+      "textures": {
+        "UniqueMap": {},
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "detail_blade",
+        "normal": "detail_normal",
+        "mra": "detail_mra",
+        "special_mask": "detail_special_mask",
+        "energy_pattern": "detail_energy_pattern",
+        "flow_pattern": "detail_flow_pattern",
+        "noise_pattern": "detail_noise_pattern"
+      },
+      "baseAlphaIsOpacity": false,
+      "bloodMaskChannel": 1,
+      "bloodScanMaskChannel": 2
+    },
+    "hat": {
+      "profile": "surface",
+      "scalars": {
+        "LQ_Metallic": 0.5,
+        "LQ_Roughness": 0.5,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {},
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "hat_blade",
+        "normal": "hat_normal",
+        "mra": "hat_mra"
+      },
+      "baseAlphaIsOpacity": true,
+      "opacityFromMraAlpha": true,
+      "twoSided": true,
+      "alphaCutoff": 0.3330000042915344
+    },
+    "pendant_01": {
+      "profile": "surface",
+      "scalars": {
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {},
+      "textures": {
+        "BaseColorMap": {},
+        "MRAMap": {},
+        "NCEMap": {},
+        "MaskMap": {}
+      },
+      "bindings": {
+        "blade": "pendant_01_blade",
+        "normal": "pendant_01_normal",
+        "mra": "pendant_01_mra"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": true
+    },
+    "pendant_02": {
+      "profile": "surface",
+      "scalars": {
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {},
+      "textures": {
+        "BaseColorMap": {},
+        "MRAMap": {},
+        "NCEMap": {},
+        "MaskMap": {}
+      },
+      "bindings": {
+        "blade": "pendant_02_blade",
+        "normal": "pendant_02_normal",
+        "mra": "pendant_02_mra"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": true
+    },
+    "screen": {
+      "profile": "screen",
+      "scalars": {
+        "ScreenEmissiveStr": 0
+      },
+      "vectors": {},
+      "textures": {},
+      "placeholder": true
+    },
+    "slash_trail": {
+      "profile": "trail",
+      "translucent": true,
+      "alphaCutoff": 0.001,
+      "baseAlphaIsOpacity": true,
+      "scalars": {},
+      "vectors": {},
+      "textures": {},
+      "bindings": {
+        "blade": "slash_trail",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern"
+      }
+    }
+  },
+  "clips": {
+    "sheathed_inspect": {
+      "curves": {
+        "ScanOffset": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 3.5,
+                "Value": 1.0,
+                "ArriveTangent": 0.9,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.710671,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 3.67,
+                "Value": 0.9,
+                "ArriveTangent": 0.710671,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.68,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.032224,
+                "Value": 0.710671,
+                "ArriveTangent": 0.68,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.65,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.500742,
+                "Value": 0.68,
+                "ArriveTangent": 0.65,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.55,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.571763,
+                "Value": 0.65,
+                "ArriveTangent": 0.55,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.3,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.684195,
+                "Value": 0.55,
+                "ArriveTangent": 0.3,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.824022,
+                "Value": 0.3,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 5.047251,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.22,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 13.2,
+                "Value": 0.0,
+                "ArriveTangent": -0.22,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.3,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 13.533051,
+                "Value": -0.22,
+                "ArriveTangent": -0.3,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.35,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 13.683378,
+                "Value": -0.3,
+                "ArriveTangent": -0.35,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.7,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 13.892324,
+                "Value": -0.35,
+                "ArriveTangent": -0.7,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.9,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 14.045635,
+                "Value": -0.7,
+                "ArriveTangent": -0.9,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 14.11479,
+                "Value": -0.9,
+                "ArriveTangent": -1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 14.732298,
+                "Value": -1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanOffset",
+          "CurveTypeFlags": 4
+        }
+      }
+    },
+    "inspect": {
+      "curves": {
+        "ScanOffset": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Cubic",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 3.5,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Cubic",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 3.67,
+                "Value": 0.9,
+                "ArriveTangent": -0.54362243,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.54362243,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.032224,
+                "Value": 0.710671,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.500742,
+                "Value": 0.68,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Cubic",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.571763,
+                "Value": 0.65,
+                "ArriveTangent": -0.708628,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.708628,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Cubic",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.684195,
+                "Value": 0.55,
+                "ArriveTangent": -1.3874639,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -1.3874639,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 4.824022,
+                "Value": 0.3,
+                "ArriveTangent": -0.038978793,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.038978793,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 5.0472507,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 13.2,
+                "Value": 0.0,
+                "ArriveTangent": -0.048028514,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -0.048028514,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 13.533051,
+                "Value": -0.22,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 13.683378,
+                "Value": -0.3,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Cubic",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 13.892324,
+                "Value": -0.35,
+                "ArriveTangent": -1.1041884,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -1.1041884,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Cubic",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 14.045635,
+                "Value": -0.7,
+                "ArriveTangent": -2.4722931,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": -2.4722931,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 14.11479,
+                "Value": -0.9,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 14.732298,
+                "Value": -1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanOffset",
+          "CurveTypeFlags": 4
+        }
+      }
+    }
+  },
+  "slashTrail": {
+    "material": "slash_trail",
+    "bladeMaterial": "detail",
+    "historySeconds": 0.16,
+    "starts": {
+      "attack1": 0.18992622,
+      "attack2": 0.23231532,
+      "attack3": 0.22655623,
+      "sheathed_attack1": 0.2015602,
+      "sheathed_attack2": 0.20002815
+    }
+  },
+  "worldAttachments": {
+    "sheath": {
+      "anchor": "hips",
+      "bone": "Bone002",
+      "offset": [
+        0.32,
+        -0.27,
+        0.06
+      ],
+      "rotationDegrees": [
+        0,
+        0,
+        175
+      ],
+      "origin": [
+        0,
+        0.1594,
+        0
+      ],
+      "preserveBoneScale": false,
+      "scale": 0.74,
+      "storedForm": "sheathed",
+      "storedMaterials": [
+        "blade",
+        "detail"
+      ],
+      "mirrorWithHand": false,
+      "upright": true,
+      "groundClearance": 0.08,
+      "handForm": "sheathed",
+      "handClips": [
+        "equip",
+        "equip_special",
+        "attack1"
+      ]
+    }
+  }
+}

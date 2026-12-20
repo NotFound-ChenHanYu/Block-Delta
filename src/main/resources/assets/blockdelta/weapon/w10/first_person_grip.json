@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "nearGrip": {
+    "reference": [0.03545938, 0.02436536, -0.01867196],
+    "offset": [-0.061612, 0.034959, -0.018464],
+    "fullDistance": 0.022,
+    "releaseDistance": 0.050
+  },
+  "clips": {
+    "inspect": [
+      {"start": 0.3, "end": 3.85, "fade": 0.18, "offset": [-0.020, -0.027, 0]}
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "retargetTracks": [
+    "sprint",
+    "sprint_enter",
+    "sprint_exit",
+    "prone_idle",
+    "prone_f"
+  ]
+}

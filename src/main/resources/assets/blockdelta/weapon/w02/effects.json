@@ -1,0 +1,92 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "gem",
+      "scalars": {
+        "GemDepth": 0.5,
+        "GemTilling": 5.0,
+        "HeightMaskMax": 0.507231,
+        "HeightMaskMin": 0.409259,
+        "Caustics2Tile": 15.0,
+        "CausticsTile": 50.0,
+        "GemEdgeIntensity": 5.0,
+        "Speed": 3.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "CausticsColor": [
+          1.0,
+          0.0,
+          0.14996,
+          1.0
+        ],
+        "GemColor": [
+          0.15,
+          0.0,
+          0.007454,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "MaskMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "gemMaskChannel": 2
+    },
+    "screen": {
+      "scalars": {},
+      "vectors": {},
+      "textures": {}
+    }
+  },
+  "clips": {},
+  "textures": [
+    {
+      "output": "textures/weapon/w02/blade.png"
+    },
+    {
+      "output": "textures/weapon/w02/normal.png"
+    },
+    {
+      "output": "textures/weapon/w02/mra.png"
+    },
+    {
+      "output": "textures/weapon/w02/special_mask.png"
+    },
+    {
+      "output": "textures/weapon/w02/energy_pattern.png"
+    },
+    {
+      "output": "textures/weapon/w02/screen.png"
+    },
+    {
+      "output": "textures/weapon/w02/screen01.png"
+    },
+    {
+      "output": "textures/weapon/w02/screen02.png"
+    },
+    {
+      "output": "textures/weapon/w02/circuit.png"
+    },
+    {
+      "output": "textures/weapon/w02/space.png"
+    }
+  ],
+  "textureInterpretation": {
+    "mra": {
+      "channels": [
+        "metallic",
+        "roughness",
+        "ambient_occlusion"
+      ]
+    },
+    "normal": {},
+    "gemMask": {
+      "channel": "B",
+      "channelIndex": 2
+    }
+  }
+}

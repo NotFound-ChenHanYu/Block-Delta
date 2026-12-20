@@ -1,0 +1,52 @@
+{
+  "format": "RBG1",
+  "source": {
+    "file": "02_动作/01_专属动作/第一人称手部/坠星者_待机_姿势_第一人称手部__caccea6cd9.psa",
+    "sha256": "8401593dd909eaf21d9a7bbf40034f6aae321ccd6eb40aa7a9796cd8e36fae81"
+  },
+  "frame": 0,
+  "units": "meters",
+  "method": "Euclidean world-space distance from source wrist to middle-finger root; finger tracks are not rendered.",
+  "right": {
+    "palmLength": 0.07732922218482542,
+    "wristBone": "RightHand",
+    "palmBone": "RightHandMiddle1",
+    "wristPosition": [
+      -0.26249441034529236,
+      1.405636687114276,
+      0.2682377546583642
+    ],
+    "palmPosition": [
+      -0.2626457439781609,
+      1.4701190023869222,
+      0.3109204996371109
+    ],
+    "palmOffset": [
+      -0.074596964476676,
+      -0.012100341891749467,
+      0.01639166583717251
+    ]
+  },
+  "rightPalmLengthMeters": 0.07732922218482542,
+  "left": {
+    "palmLength": 0.07732906785731354,
+    "wristBone": "LeftHand",
+    "palmBone": "LeftHandMiddle1",
+    "wristPosition": [
+      0.2219454698290419,
+      1.4266106480664482,
+      0.3462551008785361
+    ],
+    "palmPosition": [
+      0.19450215521834865,
+      1.4847408156612592,
+      0.38923803742617913
+    ],
+    "palmOffset": [
+      0.07459673185504431,
+      0.012100306999723476,
+      -0.016391786902249475
+    ]
+  },
+  "leftPalmLengthMeters": 0.07732906785731354
+}

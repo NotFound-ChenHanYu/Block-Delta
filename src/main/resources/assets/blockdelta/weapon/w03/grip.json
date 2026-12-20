@@ -1,0 +1,52 @@
+{
+  "format": "RBG1",
+  "source": {
+    "file": "02_动作/01_专属动作/第一人称手部/北极星_待机_循环_第一人称手部__23db6573bf.psa",
+    "sha256": "3a51998ae8f3b8eb1127057c9f434dfa7d014b485847b8868bab608d4eb8e3c6"
+  },
+  "frame": 0,
+  "units": "meters",
+  "method": "Euclidean world-space distance from source wrist to middle-finger root; finger tracks are not rendered.",
+  "right": {
+    "palmLength": 0.07732918114175746,
+    "wristBone": "RightHand",
+    "palmBone": "RightHandMiddle1",
+    "wristPosition": [
+      -0.25934758685823117,
+      1.4044578079436925,
+      0.26845382984731064
+    ],
+    "palmPosition": [
+      -0.2602411253428863,
+      1.4691264728500413,
+      0.3108444847639494
+    ],
+    "palmOffset": [
+      -0.07459690248780858,
+      -0.012100416993494303,
+      0.016391698023692267
+    ]
+  },
+  "rightPalmLengthMeters": 0.07732918114175746,
+  "left": {
+    "palmLength": 0.07732895240363426,
+    "wristBone": "LeftHand",
+    "palmBone": "LeftHandMiddle1",
+    "wristPosition": [
+      0.22194661420126538,
+      1.4266117064338797,
+      0.34625574155285016
+    ],
+    "palmPosition": [
+      0.19450330272295616,
+      1.4847413193081398,
+      0.38923922258960064
+    ],
+    "palmOffset": [
+      0.07459664602439688,
+      0.012100380909491698,
+      -0.01639157828581858
+    ]
+  },
+  "leftPalmLengthMeters": 0.07732895240363426
+}

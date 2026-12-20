@@ -1,0 +1,52 @@
+{
+  "format": "RBG1",
+  "source": {
+    "file": "02_动作/01_配置引用动作/淬火刀动作族/第一人称手部/龙牙引用淬火刀动作族_待机_循环_第一人称手部__92509998e5.psa",
+    "sha256": "e0a864d3dc69ad059ff0c604dc9a16965e3eedec8ff62a6eb00c4cd633055b6f"
+  },
+  "frame": 0,
+  "units": "meters",
+  "method": "Euclidean world-space distance from source wrist to middle-finger root; finger tracks are not rendered.",
+  "right": {
+    "palmLength": 0.07732908039525309,
+    "wristBone": "RightHand",
+    "palmBone": "RightHandMiddle1",
+    "wristPosition": [
+      -0.1901464743024562,
+      1.4690183135069474,
+      0.33590092205490335
+    ],
+    "palmPosition": [
+      -0.18014376352593603,
+      1.536258346866941,
+      0.3727588976591569
+    ],
+    "palmOffset": [
+      -0.07459682142544354,
+      -0.012100327586654996,
+      0.016391708752532097
+    ]
+  },
+  "rightPalmLengthMeters": 0.07732908039525309,
+  "left": {
+    "palmLength": 0.07732911494997503,
+    "wristBone": "LeftHand",
+    "palmBone": "LeftHandMiddle1",
+    "wristPosition": [
+      0.2427723554818639,
+      1.374602900756513,
+      0.44894310115240216
+    ],
+    "palmPosition": [
+      0.2170512747678067,
+      1.4341369342621417,
+      0.4910609937919691
+    ],
+    "palmOffset": [
+      0.07459674616015255,
+      0.012100408327631623,
+      -0.016391884653948446
+    ]
+  },
+  "leftPalmLengthMeters": 0.07732911494997503
+}

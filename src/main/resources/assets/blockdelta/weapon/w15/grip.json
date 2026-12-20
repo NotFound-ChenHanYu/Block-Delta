@@ -1,0 +1,52 @@
+{
+  "format": "RBG1",
+  "source": {
+    "file": "02_动作/01_专属动作/第一人称手部/电锯惊魂_待机_循环_第一人称手部__c909f7cd62.psa",
+    "sha256": "be3ecf5c4c2d5248c435a8d1b8903de054b7cd840d287e80a5e14c04de07e1fa"
+  },
+  "frame": 0,
+  "units": "meters",
+  "method": "Euclidean world-space distance from source wrist to middle-finger root; finger tracks are not rendered.",
+  "right": {
+    "palmLength": 0.07732911075734868,
+    "wristBone": "RightHand",
+    "palmBone": "RightHandMiddle1",
+    "wristPosition": [
+      -0.2967220371778007,
+      1.1872465627374422,
+      0.19591030532408535
+    ],
+    "palmPosition": [
+      -0.30256946663671647,
+      1.1912478191619253,
+      0.2729141291659624
+    ],
+    "palmOffset": [
+      -0.0745968595724387,
+      -0.012100371694029093,
+      0.01639170159997224
+    ]
+  },
+  "rightPalmLengthMeters": 0.07732911075734868,
+  "left": {
+    "palmLength": 0.07732904907771807,
+    "wristBone": "LeftHand",
+    "palmBone": "LeftHandMiddle1",
+    "wristPosition": [
+      -0.10489688561392388,
+      1.4570270120381283,
+      0.33117991320256557
+    ],
+    "palmPosition": [
+      -0.15654630977188247,
+      1.4637859581313908,
+      0.3883326512220497
+    ],
+    "palmOffset": [
+      0.07459670801319798,
+      0.01210043097739949,
+      -0.016391684382174893
+    ]
+  },
+  "leftPalmLengthMeters": 0.07732904907771807
+}

@@ -1,0 +1,53 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "starfield",
+      "scalars": {
+        "DetailAlbedoUVScale": 2.0,
+        "FlowSpeed": 0.1,
+        "StarrySkyHeightEmissiveScale": 5.0,
+        "HeightRatio": 2.0,
+        "StarryUVScale": 3.0,
+        "NormalFlatten": 0.1,
+        "Metallic": 0.5,
+        "Roughness": 0.2,
+        "StarrySkyHeightContrast": 0.1,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "DetailAlbedoColor": [
+          0.1,
+          0.098333,
+          0.09,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {},
+        "StarrySkyMap": {},
+        "GemNormTex": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern"
+      },
+      "baseAlphaIsOpacity": false
+    },
+    "screen": {
+      "profile": "screen",
+      "scalars": {
+        "ScreenEmissiveStr": 0
+      },
+      "vectors": {},
+      "textures": {},
+      "placeholder": true
+    }
+  },
+  "clips": {}
+}

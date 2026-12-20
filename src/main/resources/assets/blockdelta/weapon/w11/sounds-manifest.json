@@ -1,0 +1,68 @@
+{
+  "formatVersion": 1,
+  "events": {
+    "e01": {
+      "soundEvent": "blockdelta:weapon.w11.e01",
+      "sampleIds": [
+        "1006842912"
+      ]
+    },
+    "e02": {
+      "soundEvent": "blockdelta:weapon.w11.e02",
+      "sampleIds": [
+        "1025773632"
+      ]
+    },
+    "e03": {
+      "soundEvent": "blockdelta:weapon.w11.e03",
+      "sampleIds": [
+        "850409131"
+      ]
+    },
+    "e04": {
+      "soundEvent": "blockdelta:weapon.w11.e04",
+      "sampleIds": [
+        "359369404"
+      ]
+    },
+    "e05": {
+      "soundEvent": "blockdelta:weapon.w11.e05",
+      "sampleIds": [
+        "58065740"
+      ]
+    },
+    "e06": {
+      "soundEvent": "blockdelta:weapon.w11.e06",
+      "sampleIds": [
+        "470140932"
+      ]
+    },
+    "e07": {
+      "soundEvent": "blockdelta:weapon.w11.e07",
+      "sampleIds": [
+        "375359101"
+      ]
+    },
+    "e08": {
+      "soundEvent": "blockdelta:weapon.w11.e08",
+      "sampleIds": [
+        "250313316",
+        "527266781"
+      ]
+    },
+    "e09": {
+      "soundEvent": "blockdelta:weapon.w11.e09",
+      "sampleIds": [
+        "762275057",
+        "857141404"
+      ]
+    },
+    "e10": {
+      "soundEvent": "blockdelta:weapon.w11.e10",
+      "sampleIds": [
+        "797075248",
+        "860008349"
+      ]
+    }
+  }
+}

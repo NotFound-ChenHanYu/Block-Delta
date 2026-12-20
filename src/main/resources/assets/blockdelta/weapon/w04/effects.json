@@ -1,0 +1,190 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "iridescent",
+      "scalars": {
+        "GemMetallic": 1.0,
+        "GemRoughness": 0.1,
+        "Diamond_UVScaleX": 1.5,
+        "RingOffestX": 0.67,
+        "RingOffestY": 0.5,
+        "CarbonFiberERoughness": 0.33,
+        "LaserNoiseUVScale": 5.0,
+        "PannerIntensity": 5.5,
+        "Diamond_HeightRatio": -1.0,
+        "CarbonFiberNormalIntensity": 0.2,
+        "DiamondMask_Brightness": 20.0,
+        "InspectIntensity": 20.0,
+        "inspectSpeed": 2.0,
+        "CarbonFiberNRUVScale": 5.0,
+        "Diamond_UVScaleY": 3.0,
+        "CarbonFiberBaseColorBrightness": 1.0,
+        "DiamondMaskContrast": 0.1,
+        "RingCount": 5.0,
+        "RingSpeed": 0.5,
+        "UseLaserMask": 1.0,
+        "IsPanner": 1.0,
+        "IsInspect": 0.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "EmissiveColor": [
+          0.987607,
+          0.600637,
+          2.0,
+          1.0
+        ],
+        "[Iridescence]Position": [
+          0.911901,
+          0.690037,
+          1.0,
+          1.0
+        ],
+        "GEM_[Iridescence]Position": [
+          0.14,
+          0.14,
+          0.2,
+          1.0
+        ],
+        "GEM_[Iridescence]Color": [
+          0.1625,
+          0.05,
+          0.5,
+          1.0
+        ],
+        "[Iridescence]Color": [
+          0.935,
+          0.68,
+          1.7,
+          1.0
+        ]
+      },
+      "textures": {
+        "UniqueMap": {},
+        "CarbonFiberNR": {},
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern"
+      }
+    },
+    "glass": {
+      "profile": "glass",
+      "scalars": {
+        "IOR": 1.5,
+        "Specular": 0.8,
+        "GlassOpacityHD": 0.5,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "GlassColor": [
+          0.944564,
+          0.788622,
+          1.0,
+          1.0
+        ],
+        "GlassIORColor": [
+          0.738078,
+          0.115319,
+          1.0,
+          1.0
+        ],
+        "GlassEmissiveColor": [
+          0.935657,
+          0.904656,
+          1.0,
+          0.02
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "glass_blade",
+        "normal": "glass_normal",
+        "mra": "glass_mra",
+        "special_mask": "glass_special_mask",
+        "energy_pattern": "glass_energy_pattern"
+      },
+      "translucent": true
+    },
+    "logo": {
+      "profile": "hologram",
+      "scalars": {
+        "Metallic": 1.0,
+        "LogoScale_B": 50.0,
+        "LogoScale": 0.8,
+        "MatCapIntensity": 0.5,
+        "ExponentIn": 2.5,
+        "LogoIntensity": 1.0,
+        "LogoDepth": 0.35,
+        "LogoOffestX": -0.22,
+        "LogoOffestY": 11.58,
+        "Roughness": 0.1,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "FresnelColor": [
+          0.075487,
+          0.012777,
+          0.114583,
+          15.0
+        ],
+        "LogoColor": [
+          0.110667,
+          0.124149,
+          0.192,
+          20.0
+        ],
+        "LocalToMeshX": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "LocalToMeshY": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "LocalToMeshZ": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "textures": {
+        "LogoMap": {},
+        "MatCapMap": {}
+      },
+      "bindings": {
+        "blade": "logo_blade",
+        "normal": "logo_normal",
+        "mra": "logo_mra",
+        "special_mask": "logo_special_mask",
+        "energy_pattern": "logo_energy_pattern"
+      }
+    },
+    "screen": {
+      "profile": "screen",
+      "scalars": {
+        "ScreenEmissiveStr": 0
+      },
+      "vectors": {},
+      "textures": {},
+      "placeholder": true
+    }
+  },
+  "clips": {}
+}

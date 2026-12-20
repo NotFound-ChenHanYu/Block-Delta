@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "coordinateSpace": "camera",
+  "props": {
+    "hat": {
+      "resourceRoot": "props/hat/",
+      "materials": [
+        "hat"
+      ],
+      "clips": {
+        "sheathed_inspect": {
+          "start": 0.0001,
+          "end": 17.016666
+        },
+        "inspect": {
+          "start": 0.0001,
+          "end": 15.6
+        }
+      }
+    },
+    "pendant": {
+      "resourceRoot": "props/pendant/",
+      "materials": [
+        "pendant_01",
+        "pendant_02"
+      ],
+      "clips": {
+        "sheathed_inspect": {
+          "start": 0.0001,
+          "end": 17.016666
+        },
+        "inspect": {
+          "start": 0.0001,
+          "end": 15.6
+        }
+      }
+    }
+  }
+}

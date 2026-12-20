@@ -1,0 +1,936 @@
+{
+  "schemaVersion": 1,
+  "damageDivisor": 5,
+  "weapons": {
+    "w01": {
+      "name": "重塑",
+      "lore": "路遥不泯其志，行久不褪其锋。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.23000000417232513,
+          "backswingTime": 0.20000000298023224,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.5670000314712524
+        },
+        {
+          "stage": 2,
+          "damage": 6.4,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.7,
+          "castTime": 0.20999999344348907,
+          "backswingTime": 0.20000000298023224,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7170000076293945
+        },
+        {
+          "stage": 3,
+          "damage": 8.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.3499999940395355,
+          "backswingTime": 0.4000000059604645,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.6670000553131104
+        }
+      ]
+    },
+    "w02": {
+      "name": "信条",
+      "lore": "觉醒之道，就在其中。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 5.0,
+          "reach": 1.55,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.2160000056028366,
+          "backswingTime": 0.11599999666213989,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7170000076293945
+        },
+        {
+          "stage": 2,
+          "damage": 5.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.2160000056028366,
+          "backswingTime": 0.13300000131130219,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.9170000553131104
+        },
+        {
+          "stage": 3,
+          "damage": 5.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.25,
+          "backswingTime": 0.4000000059604645,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.183000087738037
+        }
+      ]
+    },
+    "w09": {
+      "name": "黑海",
+      "lore": "直面深海，直面恐惧。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.4,
+          "castTime": 0.32499998807907104,
+          "backswingTime": 0.20000000298023224,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7999999523162842
+        },
+        {
+          "stage": 2,
+          "damage": 5.4,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.20000000298023224,
+          "backswingTime": 0.15000000596046448,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7330000400543213
+        },
+        {
+          "stage": 3,
+          "damage": 9.0,
+          "reach": 1.7,
+          "radius": 0.1,
+          "width": 0.4,
+          "height": 1.0,
+          "castTime": 0.5,
+          "backswingTime": 0.5,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.3329999446868896
+        }
+      ]
+    },
+    "w03": {
+      "name": "北极星",
+      "lore": "天空属于哈夫克。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.2329999953508377,
+          "backswingTime": 0.16699999570846558,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.0
+        },
+        {
+          "stage": 2,
+          "damage": 6.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.367000013589859,
+          "backswingTime": 0.2329999953508377,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.200000047683716
+        },
+        {
+          "stage": 3,
+          "damage": 8.4,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.31666699051856995,
+          "backswingTime": 0.5,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.7166669368743896
+        }
+      ]
+    },
+    "w05": {
+      "name": "暗星",
+      "lore": "始于暗星，归于湮灭。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.7,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.23000000417232513,
+          "backswingTime": 0.20000000298023224,
+          "waitTime": 0.25,
+          "beforeTime": 0.05000000074505806,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.9329999685287476
+        },
+        {
+          "stage": 2,
+          "damage": 6.0,
+          "reach": 1.75,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.2800000011920929,
+          "backswingTime": 0.30000001192092896,
+          "waitTime": 0.25,
+          "beforeTime": 0.05000000074505806,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.132999897003174
+        },
+        {
+          "stage": 3,
+          "damage": 9.0,
+          "reach": 1.9,
+          "radius": 0.1,
+          "width": 0.5,
+          "height": 0.5,
+          "castTime": 0.4000000059604645,
+          "backswingTime": 0.5,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 3.2829999923706055
+        }
+      ]
+    },
+    "w06": {
+      "name": "黑伤",
+      "lore": "魂的武器。似刀似剑，兼刀剑之能，已与魂同历无数风雨。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.5,
+          "height": 1.0,
+          "castTime": 0.23600000143051147,
+          "backswingTime": 0.16660000383853912,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.0
+        },
+        {
+          "stage": 2,
+          "damage": 6.6,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.5,
+          "castTime": 0.26499998569488525,
+          "backswingTime": 0.25,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.2829999923706055
+        },
+        {
+          "stage": 3,
+          "damage": 9.0,
+          "reach": 1.9,
+          "radius": 0.1,
+          "width": 0.8,
+          "height": 0.8,
+          "castTime": 0.30000001192092896,
+          "backswingTime": 0.3499999940395355,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 3.5833330154418945
+        }
+      ],
+      "extraStates": {
+        "drawn": {
+          "name": "拔刀状态连击",
+          "attacks": [
+            {
+              "stage": 1,
+              "damage": 6.0,
+              "reach": 1.8,
+              "radius": 0.1,
+              "width": 1.0,
+              "height": 0.7,
+              "castTime": 0.23600000143051147,
+              "backswingTime": 0.16660000383853912,
+              "waitTime": 0.25,
+              "beforeTime": 0.10000000149011612,
+              "afterTime": 0.10000000149011612,
+              "duration": 3.5
+            },
+            {
+              "stage": 2,
+              "damage": 6.6,
+              "reach": 1.8,
+              "radius": 0.1,
+              "width": 1.0,
+              "height": 0.5,
+              "castTime": 0.26499998569488525,
+              "backswingTime": 0.25,
+              "waitTime": 0.25,
+              "beforeTime": 0.10000000149011612,
+              "afterTime": 0.10000000149011612,
+              "duration": 2.4830000400543213
+            }
+          ]
+        }
+      }
+    },
+    "w04": {
+      "name": "坠星者",
+      "lore": "凡人仰望天空，智者俯瞰星辰。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.2160000056028366,
+          "backswingTime": 0.15000000596046448,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.9329999685287476
+        },
+        {
+          "stage": 2,
+          "damage": 7.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.4000000059604645,
+          "backswingTime": 0.18299999833106995,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.130000114440918
+        },
+        {
+          "stage": 3,
+          "damage": 6.6,
+          "reach": 1.9,
+          "radius": 0.1,
+          "width": 0.5,
+          "height": 0.5,
+          "castTime": 0.15000000596046448,
+          "backswingTime": 0.44999998807907104,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.0160000324249268
+        }
+      ]
+    },
+    "w10": {
+      "name": "赤枭",
+      "lore": "漆黑夜中，噬影而行。",
+      "fireInterval": 1.1399999856948853,
+      "stageIntervalsOnly": true,
+      "equipTime": 0.47999998927116394,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 5.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.2160000056028366,
+          "backswingTime": 0.1599999964237213,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.25
+        },
+        {
+          "stage": 2,
+          "damage": 5.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.16599999368190765,
+          "backswingTime": 0.12999999523162842,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.4670000076293945
+        },
+        {
+          "stage": 3,
+          "damage": 7.8,
+          "reach": 1.5,
+          "radius": 0.1,
+          "width": 0.4,
+          "height": 1.0,
+          "castTime": 0.367000013589859,
+          "backswingTime": 0.5,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.8329999446868896
+        }
+      ]
+    },
+    "w08": {
+      "name": "怜悯",
+      "lore": "无人宽恕，无人怜悯。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 5.4,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.23600000143051147,
+          "backswingTime": 0.164000004529953,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.25
+        },
+        {
+          "stage": 2,
+          "damage": 6.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.14800000190734863,
+          "backswingTime": 0.40299999713897705,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7829999923706055
+        },
+        {
+          "stage": 3,
+          "damage": 7.8,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.3199999928474426,
+          "backswingTime": 0.2800000011920929,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7170000076293945
+        }
+      ]
+    },
+    "w07": {
+      "name": "龙牙",
+      "lore": "世间万物，无不可摧。",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 5.4,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.18330000340938568,
+          "backswingTime": 0.3199999928474426,
+          "waitTime": 0.25,
+          "beforeTime": 0.05000000074505806,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.75
+        },
+        {
+          "stage": 2,
+          "damage": 6.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.10999999940395355,
+          "backswingTime": 0.3499999940395355,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.6200000047683716
+        },
+        {
+          "stage": 3,
+          "damage": 7.8,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.11599999666213989,
+          "backswingTime": 0.6499999761581421,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.15000000596046448,
+          "duration": 2.1600000858306885
+        }
+      ]
+    },
+    "w11": {
+      "name": "影锋",
+      "lore": "于生死边缘主宰生死",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 5.4,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.2160000056028366,
+          "backswingTime": 0.11599999666213989,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.0
+        },
+        {
+          "stage": 2,
+          "damage": 5.4,
+          "reach": 1.7,
+          "radius": 0.1,
+          "width": 0.4,
+          "height": 0.8,
+          "castTime": 0.2160000056028366,
+          "backswingTime": 0.13300000131130219,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.0
+        },
+        {
+          "stage": 3,
+          "damage": 5.4,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.25,
+          "backswingTime": 0.25,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.5
+        }
+      ]
+    },
+    "w12": {
+      "name": "黑鹰",
+      "lore": "荣耀之刃，勇者之证",
+      "fireInterval": 0.5,
+      "equipTime": 0.3499999940395355,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 5.4,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.2160000056028366,
+          "backswingTime": 0.1599999964237213,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.25
+        },
+        {
+          "stage": 2,
+          "damage": 5.4,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.2160000056028366,
+          "backswingTime": 0.1599999964237213,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.25
+        }
+      ]
+    },
+    "w13": {
+      "name": "战术匕首",
+      "lore": "",
+      "fireInterval": 0.5,
+      "equipTime": 0.3499999940395355,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 5.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.25,
+          "backswingTime": 0.25,
+          "waitTime": 0.33399999141693115,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.5
+        },
+        {
+          "stage": 2,
+          "damage": 6.8,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.25,
+          "backswingTime": 0.25,
+          "waitTime": 0.33399999141693115,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.5
+        }
+      ]
+    },
+    "w14": {
+      "name": "挽歌",
+      "lore": "属于野兽的咏叹调，献给猎物的安魂曲",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.5,
+          "castTime": 0.30000001192092896,
+          "backswingTime": 0.20000000298023224,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.0
+        },
+        {
+          "stage": 2,
+          "damage": 6.6,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.5,
+          "castTime": 0.30000001192092896,
+          "backswingTime": 0.23000000417232513,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.1670000553131104
+        },
+        {
+          "stage": 3,
+          "damage": 9.4,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 0.7,
+          "height": 0.7,
+          "castTime": 0.44999998807907104,
+          "backswingTime": 0.4000000059604645,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 3.5999999046325684
+        }
+      ]
+    },
+    "w15": {
+      "name": "电锯惊魂",
+      "lore": "坦白即生路",
+      "fireInterval": 0.5,
+      "equipTime": 0.5,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 7.2,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.4,
+          "castTime": 0.5,
+          "backswingTime": 0.25,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.4830000400543213
+        },
+        {
+          "stage": 2,
+          "damage": 6.6,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.25,
+          "backswingTime": 0.33000001311302185,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 2.0999999046325684
+        },
+        {
+          "stage": 3,
+          "damage": 7.8,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.4,
+          "castTime": 0.25,
+          "backswingTime": 0.33000001311302185,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.9500000476837158
+        }
+      ]
+    },
+    "w16": {
+      "name": "处刑者（一阶）",
+      "lore": "于阴影之中，静待归人",
+      "fireInterval": 0.5,
+      "equipTime": 0.26600000262260437,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.25,
+          "backswingTime": 0.1599999964237213,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.659999966621399
+        },
+        {
+          "stage": 2,
+          "damage": 6.6,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.43299999833106995,
+          "backswingTime": 0.4000000059604645,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7300000190734863
+        }
+      ]
+    },
+    "w17": {
+      "name": "处刑者（二阶）",
+      "lore": "于阴影之中，静待归人",
+      "fireInterval": 0.5,
+      "equipTime": 0.550000011920929,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.25,
+          "backswingTime": 0.1599999964237213,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.659999966621399
+        },
+        {
+          "stage": 2,
+          "damage": 6.6,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.43299999833106995,
+          "backswingTime": 0.4000000059604645,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7300000190734863
+        }
+      ]
+    },
+    "w18": {
+      "name": "处刑者（三阶）",
+      "lore": "于阴影之中，静待归人",
+      "fireInterval": 0.5,
+      "equipTime": 0.550000011920929,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.25,
+          "backswingTime": 0.1599999964237213,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.659999966621399
+        },
+        {
+          "stage": 2,
+          "damage": 6.6,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.43299999833106995,
+          "backswingTime": 0.4000000059604645,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7300000190734863
+        },
+        {
+          "stage": 3,
+          "damage": 9.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.3659999966621399,
+          "backswingTime": 0.25,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.6799999475479126
+        }
+      ]
+    },
+    "w19": {
+      "name": "处刑者（四阶）",
+      "lore": "于阴影之中，静待归人",
+      "fireInterval": 0.5,
+      "equipTime": 0.550000011920929,
+      "attacks": [
+        {
+          "stage": 1,
+          "damage": 6.0,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.25,
+          "backswingTime": 0.1599999964237213,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.659999966621399
+        },
+        {
+          "stage": 2,
+          "damage": 6.6,
+          "reach": 1.6,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.43299999833106995,
+          "backswingTime": 0.4000000059604645,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.7300000190734863
+        },
+        {
+          "stage": 3,
+          "damage": 9.0,
+          "reach": 1.8,
+          "radius": 0.1,
+          "width": 1.0,
+          "height": 0.2,
+          "castTime": 0.3659999966621399,
+          "backswingTime": 0.25,
+          "waitTime": 0.25,
+          "beforeTime": 0.10000000149011612,
+          "afterTime": 0.10000000149011612,
+          "duration": 1.6799999475479126
+        }
+      ]
+    }
+  }
+}

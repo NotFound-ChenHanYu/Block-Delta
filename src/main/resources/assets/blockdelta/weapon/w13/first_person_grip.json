@@ -1,0 +1,9 @@
+{
+  "formatVersion": 1,
+  "nearGrip": {
+    "reference": [0.03666445, -0.00198984, -0.01650080],
+    "offset": [-0.04376, 0.00544, -0.01660],
+    "fullDistance": 0.014,
+    "releaseDistance": 0.048
+  }
+}

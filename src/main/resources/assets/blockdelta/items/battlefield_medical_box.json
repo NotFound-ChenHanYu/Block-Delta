@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "blockdelta:item/battlefield_medical_box"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "jade",
+      "scalars": {
+        "[Noise]Depth": 1.35,
+        "[Noise]Intensity": 0.6,
+        "[Noise]UVScale": 0.33,
+        "[Noise]Contrast": 1.35,
+        "FresnelExponentIn": 3.0,
+        "[Flow]Intensity": 0.236,
+        "[Flow]Speed": 0.0,
+        "LQ_Metallic": 0.5,
+        "LQ_Roughness": 0.5,
+        "[Noise]SpeedX": 0.0,
+        "[Noise]SpeedY": 0.0,
+        "[Noise]PowerExp": 6.6,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "Color01": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Color02": [
+          0.277777,
+          0.0,
+          0.006491,
+          1.0
+        ],
+        "FresnelColor": [
+          0.329861,
+          0.082773,
+          0.060871,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {},
+        "MaskMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern"
+      },
+      "baseAlphaIsOpacity": false
+    },
+    "screen": {
+      "profile": "screen",
+      "scalars": {
+        "ScreenEmissiveStr": 0
+      },
+      "vectors": {},
+      "textures": {},
+      "placeholder": true
+    }
+  },
+  "clips": {}
+}

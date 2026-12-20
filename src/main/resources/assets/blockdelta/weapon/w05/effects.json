@@ -1,0 +1,143 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "volume",
+      "scalars": {
+        "IridescenceLerp": 0.3,
+        "DepthMax": 1.0,
+        "ScanSpeed": 0.035,
+        "ScatterIntensity": 0.1,
+        "ScatterPower": 0.5,
+        "InnerMax": 0.88,
+        "ScanSpeedY": 0.03,
+        "[Iridescence]Exp01": 0.6,
+        "RoughnessFactor": 0.46,
+        "ThicknessMax": 1.0,
+        "ScatterScale": 1.0,
+        "[Iridescence]Contrast01": -1.5,
+        "Depth": 1.0,
+        "DepthTiling": 1.85,
+        "[Iridescence]NormalIntensity": 1.6,
+        "[Iridescence]Offest01": 0.88,
+        "DepthMin": 0.5,
+        "InnerMin": 0.15,
+        "InnerTexRotator": 0.088,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "ScatterColor": [
+          0.0,
+          0.44403,
+          1.0,
+          1.0
+        ],
+        "[Iridescence]Position01": [
+          0.512478,
+          0.848112,
+          1.0,
+          1.0
+        ],
+        "InnerColor": [
+          0.0125,
+          0.098,
+          0.5,
+          6.0
+        ],
+        "[Iridescence]Color01": [
+          1.0,
+          0.75,
+          0.904167,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {},
+        "MaskMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern"
+      }
+    },
+    "blade_red": {
+      "profile": "volume",
+      "scalars": {
+        "IridescenceLerp": 0.0065,
+        "DepthMax": 0.95,
+        "ScanSpeed": 0.025,
+        "ScatterIntensity": 0.5,
+        "ScatterPower": 0.5,
+        "InnerMax": 1.8,
+        "ScanSpeedY": 0.025,
+        "[Iridescence]Exp01": 2.0,
+        "RoughnessFactor": 0.5,
+        "ThicknessMax": 0.85,
+        "ScatterScale": 0.5,
+        "[Iridescence]Contrast01": 1.0,
+        "Depth": 1.65,
+        "DepthTiling": 1.04,
+        "[Iridescence]NormalIntensity": 0.2,
+        "DepthMin": 0.165,
+        "InnerMin": -0.55,
+        "InnerTexRotator": 1.02,
+        "ThicknessMin": 0.15,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "ScatterColor": [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "[Iridescence]Position01": [
+          0.426339,
+          0.625674,
+          1.0,
+          1.0
+        ],
+        "InnerColor": [
+          0.314236,
+          0.0,
+          0.010247,
+          6.0
+        ],
+        "[Iridescence]Color01": [
+          0.86632,
+          1.0,
+          0.997225,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {},
+        "MaskMap": {}
+      },
+      "bindings": {
+        "blade": "blade_red_blade",
+        "normal": "blade_red_normal",
+        "mra": "blade_red_mra",
+        "special_mask": "blade_red_special_mask",
+        "energy_pattern": "blade_red_energy_pattern"
+      }
+    },
+    "screen": {
+      "profile": "screen",
+      "scalars": {
+        "ScreenEmissiveStr": 0
+      },
+      "vectors": {},
+      "textures": {},
+      "placeholder": true
+    }
+  },
+  "clips": {}
+}

@@ -1,0 +1,39 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "blockdelta:gui/quality/q1.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": ["\ue001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "blockdelta:gui/quality/q2.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": ["\ue002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "blockdelta:gui/quality/q3.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": ["\ue003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "blockdelta:gui/quality/q4.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": ["\ue004"]
+    },
+    {
+      "type": "bitmap",
+      "file": "blockdelta:gui/quality/q5.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": ["\ue005"]
+    }
+  ]
+}

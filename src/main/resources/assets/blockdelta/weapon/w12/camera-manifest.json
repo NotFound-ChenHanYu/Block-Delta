@@ -1,0 +1,1120 @@
+{
+  "weapon": "w12",
+  "file": "camera.bin",
+  "format": {
+    "magic": "RBC1",
+    "endianness": "big",
+    "strings": "DataInputStream.readUTF-compatible ASCII",
+    "header": "int magic, int clipCount",
+    "clip": "UTF name, float fps, int frames, frames * 7 floats",
+    "frame": "position XYZ in meters, unit quaternion XYZW"
+  },
+  "camera_bone": "Camera_Joint",
+  "idle_reference_world_column_major": [
+    1.0000000008156082,
+    6.60193691337957e-07,
+    -9.11582866444481e-08,
+    0.0,
+    -6.602094791669124e-07,
+    0.9999999403949993,
+    3.6465955225289566e-07,
+    0.0,
+    7.150268099893618e-08,
+    -3.6466082136473445e-07,
+    0.9999999395793854,
+    0.0,
+    5.824329493079438e-09,
+    1.600000232903336,
+    9.024973493107195e-07,
+    1.0
+  ],
+  "delta_formula": "S * inverse(idleReferenceCameraWorld) * currentCameraWorld * S",
+  "basis_column_major": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "coordinate_system": "Minecraft camera-local +X right, +Y up, -Z forward; meters",
+  "clips": [
+    {
+      "name": "idle",
+      "fps": 30.0,
+      "frames": 101,
+      "last_frame_seconds": 3.3333333333333335,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        2.714891804689309e-17,
+        -1.3980541996433026e-24,
+        -3.4510320091992086e-23,
+        1.0
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -1.0244267656389638e-09,
+        -2.3611084466094754e-09
+      ],
+      "position_max_meters": [
+        5.01119216243879e-10,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        5.011192162436672e-10,
+        1.024426543594359e-09,
+        2.3611084466094754e-09
+      ],
+      "rotation_peak_degrees_from_idle": 0.0,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0
+    },
+    {
+      "name": "equip",
+      "fps": 60.0,
+      "frames": 41,
+      "last_frame_seconds": 0.6666666666666666,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        0.001979616948501022,
+        -0.0026545224409295614,
+        0.00611724475444804,
+        0.9999758066793226
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -1.0244267656389638e-09,
+        -2.3611084466094754e-09
+      ],
+      "position_max_meters": [
+        5.01119216243879e-10,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        5.011192162436672e-10,
+        1.024426543594359e-09,
+        2.3611084466094754e-09
+      ],
+      "rotation_peak_degrees_from_idle": 0.7971063015511516,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 1.0046357580062217
+    },
+    {
+      "name": "attack1",
+      "fps": 60.0,
+      "frames": 76,
+      "last_frame_seconds": 1.25,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        -1.6978941854247388e-05,
+        2.5937333697598964e-07,
+        -1.1458061633090116e-05,
+        0.9999999997901806
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -1.0244267656389638e-09,
+        -2.3611084466094754e-09
+      ],
+      "position_max_meters": [
+        5.01119216243879e-10,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        5.011192162436672e-10,
+        1.024426543594359e-09,
+        2.3611084466094754e-09
+      ],
+      "rotation_peak_degrees_from_idle": 1.8837085526187367,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0014213646638036883
+    },
+    {
+      "name": "attack2",
+      "fps": 60.0,
+      "frames": 76,
+      "last_frame_seconds": 1.25,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        5.62220287974924e-06,
+        -4.440892098500626e-16,
+        1.309672448535105e-12,
+        -4.551606198743142e-06,
+        -0.00015177763818356897,
+        2.6109628069438272e-05,
+        0.9999999881305593
+      ],
+      "position_min_meters": [
+        -2.084998413919962e-09,
+        -0.0005349732509061234,
+        -9.51513461761717e-09
+      ],
+      "position_max_meters": [
+        5.62220287974924e-06,
+        -4.440892098500626e-16,
+        1.309672448535105e-12
+      ],
+      "position_range_meters": [
+        5.62428787816316e-06,
+        0.0005349732509056793,
+        9.516444290065705e-09
+      ],
+      "rotation_peak_degrees_from_idle": 1.5932844731332434,
+      "endpoint_position_distance_meters": 5.72505395443054e-06,
+      "endpoint_rotation_distance_degrees": 0.018058530807690282
+    },
+    {
+      "name": "inspect",
+      "fps": 60.0,
+      "frames": 322,
+      "last_frame_seconds": 5.35,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        -1.8458813424052133e-05,
+        -1.3457611199681959e-05,
+        2.393499016137222e-07,
+        0.9999999997390538
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_max_meters": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_peak_degrees_from_idle": 5.627363800450802,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.004931397468013642,
+      "additiveReconstruction": {
+        "runtimeBaseFrame": 0,
+        "mappedPhysicalBones": [
+          "Camera_Joint",
+          "LeftArm",
+          "LeftForeArm",
+          "LeftForeArmTwist_1",
+          "LeftForeArmTwist_2",
+          "LeftHand",
+          "LeftHandIndex1",
+          "LeftHandIndex2",
+          "LeftHandIndex3",
+          "LeftHandMiddle1",
+          "LeftHandMiddle2",
+          "LeftHandMiddle3",
+          "LeftHandPinky1",
+          "LeftHandPinky2",
+          "LeftHandPinky3",
+          "LeftHandRing1",
+          "LeftHandRing2",
+          "LeftHandRing3",
+          "LeftHandThumb1",
+          "LeftHandThumb2",
+          "LeftHandThumb3",
+          "LeftShoulder",
+          "RightArm",
+          "RightForeArm",
+          "RightForeArmTwist_1",
+          "RightForeArmTwist_2",
+          "RightHand",
+          "RightHandIndex1",
+          "RightHandIndex2",
+          "RightHandIndex3",
+          "RightHandMiddle1",
+          "RightHandMiddle2",
+          "RightHandMiddle3",
+          "RightHandPinky1",
+          "RightHandPinky2",
+          "RightHandPinky3",
+          "RightHandRing1",
+          "RightHandRing2",
+          "RightHandRing3",
+          "RightHandThumb1",
+          "RightHandThumb2",
+          "RightHandThumb3",
+          "RightShoulder",
+          "Root",
+          "Weapon_RightHand_Joint",
+          "b_IK_Gun",
+          "b_IK_Hand_L",
+          "b_IK_Hand_R"
+        ],
+        "formula": "T=baseT+deltaT; Q=deltaQ*baseQ; S=baseS*(1+deltaS); absent compressed tracks preserve base pose",
+        "coordinatePolicy": "Shared PSA conversion is applied once to each local base and additive pose before accumulation"
+      }
+    },
+    {
+      "name": "walk",
+      "fps": 30.0,
+      "frames": 111,
+      "last_frame_seconds": 3.6666666666666665,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        2.714891804689309e-17,
+        -1.3980541996433026e-24,
+        -3.4510320091992086e-23,
+        1.0
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -1.0244267656389638e-09,
+        -2.3611084466094754e-09
+      ],
+      "position_max_meters": [
+        5.01119216243879e-10,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        5.011192162436672e-10,
+        1.024426543594359e-09,
+        2.3611084466094754e-09
+      ],
+      "rotation_peak_degrees_from_idle": 0.0,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0
+    },
+    {
+      "name": "run",
+      "fps": 25.500001907348633,
+      "frames": 72,
+      "last_frame_seconds": 2.7843135172291538,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        2.714891804689309e-17,
+        -1.3980541996433026e-24,
+        -3.4510320091992086e-23,
+        1.0
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_max_meters": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_peak_degrees_from_idle": 0.0,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0
+    },
+    {
+      "name": "sprint",
+      "fps": 29.999998092651367,
+      "frames": 65,
+      "last_frame_seconds": 2.1333334689670225,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        -0.026435236930847164,
+        0.0032006313324532965,
+        -2.8141573642904743e-06,
+        -4.088971309056836e-06,
+        -2.160029225675639e-06,
+        -2.6358140985020724e-06,
+        0.9999999999858336
+      ],
+      "position_min_meters": [
+        -0.026435236930847168,
+        -0.01257201984957046,
+        -2.8211175457590614e-06
+      ],
+      "position_max_meters": [
+        0.025458583831787108,
+        0.010671129862752204,
+        -2.712068813377812e-06
+      ],
+      "position_range_meters": [
+        0.051893820762634275,
+        0.023243149712322664,
+        1.0904873238124942e-07
+      ],
+      "rotation_peak_degrees_from_idle": 0.2108803195541544,
+      "endpoint_position_distance_meters": 4.030466320153494e-06,
+      "endpoint_rotation_distance_degrees": 0.18113859603267676
+    },
+    {
+      "name": "sprint_enter",
+      "fps": 1289.9998779296875,
+      "frames": 345,
+      "last_frame_seconds": 0.2666666919008422,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        -6.1651517168495915e-06,
+        1.0952498996090337e-07,
+        7.783761247608745e-06,
+        0.999999999950696
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -1.0244267656389638e-09,
+        -2.3611084466094754e-09
+      ],
+      "position_max_meters": [
+        5.01119216243879e-10,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        5.011192162436672e-10,
+        1.024426543594359e-09,
+        2.3611084466094754e-09
+      ],
+      "rotation_peak_degrees_from_idle": 0.4009274710406941,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.09383771689099547
+    },
+    {
+      "name": "sprint_exit",
+      "fps": 30.0,
+      "frames": 20,
+      "last_frame_seconds": 0.6333333333333333,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        -1.4207325875756893e-06,
+        8.485221769624698e-08,
+        2.5436747819077226e-06,
+        0.9999999999957521
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_max_meters": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_peak_degrees_from_idle": 0.8163956130861467,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0
+    },
+    {
+      "name": "prone_idle",
+      "fps": 30.0,
+      "frames": 6,
+      "last_frame_seconds": 0.16666666666666666,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        -2.2108743832925214e-08,
+        6.089667037301183e-08,
+        6.32071662152597e-08,
+        1.50170444576703e-07,
+        -5.395525130410757e-08,
+        1.8580663380214903e-08,
+        0.9999999999999871
+      ],
+      "position_min_meters": [
+        -2.2108743832925214e-08,
+        6.089667037301183e-08,
+        6.32071662152597e-08
+      ],
+      "position_max_meters": [
+        -2.2108743832925214e-08,
+        6.089667037301183e-08,
+        6.32071662152597e-08
+      ],
+      "position_range_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_peak_degrees_from_idle": 1.8390847172211968e-05,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0
+    },
+    {
+      "name": "prone_f",
+      "fps": 60.0,
+      "frames": 67,
+      "last_frame_seconds": 1.1,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        2.117582368135751e-22,
+        -2.220446049250313e-16,
+        0.0,
+        3.0773226154716e-06,
+        -3.296160137319307e-05,
+        -3.3020041864717817e-06,
+        0.9999999994465799
+      ],
+      "position_min_meters": [
+        2.117582368135751e-22,
+        -1.0244267656389638e-09,
+        -2.3611084466094754e-09
+      ],
+      "position_max_meters": [
+        5.01119216243879e-10,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "position_range_meters": [
+        5.011192162436672e-10,
+        1.024426543594359e-09,
+        2.3611084466094754e-09
+      ],
+      "rotation_peak_degrees_from_idle": 1.6424299386658228,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.005427726406580216
+    },
+    {
+      "name": "prone_b",
+      "fps": 59.999996185302734,
+      "frames": 73,
+      "last_frame_seconds": 1.2000000762939502,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.007480100393295288,
+        -0.008006265640615018,
+        -0.0589608311268072,
+        -2.980229749151159e-08,
+        9.021721779932596e-06,
+        -2.986052720522135e-07,
+        0.9999999999592593
+      ],
+      "position_min_meters": [
+        0.007480100289225429,
+        -0.008535628231486125,
+        -0.066067631355262
+      ],
+      "position_max_meters": [
+        0.00915778197617655,
+        -0.00791475045175849,
+        -0.05896075473552304
+      ],
+      "position_range_meters": [
+        0.0016776816869511204,
+        0.0006208777797276355,
+        0.00710687661973896
+      ],
+      "rotation_peak_degrees_from_idle": 2.3803663808756697,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0018742460986526277
+    },
+    {
+      "name": "prone_l",
+      "fps": 60.0,
+      "frames": 53,
+      "last_frame_seconds": 0.8666666666666667,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.0055120283365249646,
+        -0.008711088818955215,
+        -0.06569633758601441,
+        1.8164282654330816e-06,
+        3.29767353645519e-05,
+        -6.678281348132807e-06,
+        0.9999999994323181
+      ],
+      "position_min_meters": [
+        0.0055120283365249646,
+        -0.008711089073124345,
+        -0.06569634008074315
+      ],
+      "position_max_meters": [
+        0.005512028461952627,
+        -0.008711088818955215,
+        -0.06569633758601441
+      ],
+      "position_range_meters": [
+        1.2542766218009982e-10,
+        2.5416913018716514e-10,
+        2.494728743029917e-09
+      ],
+      "rotation_peak_degrees_from_idle": 2.433771688509407,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0075370230340539995
+    },
+    {
+      "name": "prone_r",
+      "fps": 60.0,
+      "frames": 53,
+      "last_frame_seconds": 0.8666666666666667,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.0029323139408824177,
+        -0.008702561387144314,
+        -0.06569413271783996,
+        -8.30297602260498e-07,
+        2.0276957947438223e-06,
+        -1.146935955190694e-05,
+        0.9999999999318264
+      ],
+      "position_min_meters": [
+        0.002358183504144421,
+        -0.010160897831813287,
+        -0.07272043889130467
+      ],
+      "position_max_meters": [
+        0.0029323139408824177,
+        -0.008702561387144314,
+        -0.06568598495303635
+      ],
+      "position_range_meters": [
+        0.0005741304367379968,
+        0.0014583364446689728,
+        0.00703445393826832
+      ],
+      "rotation_peak_degrees_from_idle": 3.670044059927887,
+      "endpoint_position_distance_meters": 5.068101085445063e-05,
+      "endpoint_rotation_distance_degrees": 0.0013614924649255678
+    },
+    {
+      "name": "swim_idle",
+      "fps": 30.0,
+      "frames": 58,
+      "last_frame_seconds": 1.9,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.006854186412146143,
+        0.007086648495877812,
+        0.0011147139080550181,
+        -1.2094566761757305e-06,
+        -3.591723391577991e-08,
+        1.809262499594277e-05,
+        0.9999999998355964
+      ],
+      "position_min_meters": [
+        0.006854186412146143,
+        0.007086648495877812,
+        0.0011147106139972136
+      ],
+      "position_max_meters": [
+        0.006854186950920771,
+        0.007086648678450436,
+        0.0011147139143494677
+      ],
+      "position_range_meters": [
+        5.387746282101147e-10,
+        1.825726236859282e-10,
+        3.3003522540743513e-09
+      ],
+      "rotation_peak_degrees_from_idle": 0.3615392506999835,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.002973905758910588
+    },
+    {
+      "name": "swim_f",
+      "fps": 30.0,
+      "frames": 41,
+      "last_frame_seconds": 1.3333333333333333,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.006854180774576508,
+        0.007086649632938702,
+        0.0011147164963669024,
+        1.5959241605692573e-05,
+        -1.4437608923388496e-08,
+        7.656701355065778e-06,
+        0.9999999998433386
+      ],
+      "position_min_meters": [
+        0.006854180774576508,
+        0.007086649632938702,
+        0.0011147089392756092
+      ],
+      "position_max_meters": [
+        0.006854181311532743,
+        0.007086649766242292,
+        0.0011147164963669024
+      ],
+      "position_range_meters": [
+        5.369562355514446e-10,
+        1.3330359038832285e-10,
+        7.557091293236909e-09
+      ],
+      "rotation_peak_degrees_from_idle": 1.4741590852939714,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.003576306469763431
+    },
+    {
+      "name": "swim_b",
+      "fps": 29.999998092651367,
+      "frames": 37,
+      "last_frame_seconds": 1.2000000762939502,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.0068541783789252625,
+        0.007086808882566853,
+        0.0011147010482629427,
+        -0.013342794442808451,
+        2.3142651167698653e-05,
+        -0.0017401329954132368,
+        0.9999094665208611
+      ],
+      "position_min_meters": [
+        0.0068541783789252625,
+        0.007086808882566853,
+        0.0011146976965288713
+      ],
+      "position_max_meters": [
+        0.006854178640071965,
+        0.00708680906242054,
+        0.0011147010482629427
+      ],
+      "position_range_meters": [
+        2.611467023530545e-10,
+        1.7985368749862118e-10,
+        3.351734071494958e-09
+      ],
+      "rotation_peak_degrees_from_idle": 1.5751182231003926,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0024681342443194877
+    },
+    {
+      "name": "swim_l",
+      "fps": 30.0,
+      "frames": 39,
+      "last_frame_seconds": 1.2666666666666666,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.0068541867193451286,
+        0.007086649746940399,
+        0.001114707388336684,
+        -0.012888746456779305,
+        3.2876585463655944e-05,
+        -0.0025528907255092143,
+        0.9999136772156119
+      ],
+      "position_min_meters": [
+        0.0068541867193451286,
+        0.007086649746940399,
+        0.0011147040060036297
+      ],
+      "position_max_meters": [
+        0.006854187257378288,
+        0.007086650041710163,
+        0.001114707388336684
+      ],
+      "position_range_meters": [
+        5.380331596915866e-10,
+        2.947697641531022e-10,
+        3.3823330542609442e-09
+      ],
+      "rotation_peak_degrees_from_idle": 1.7385082934001899,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.004538831262569271
+    },
+    {
+      "name": "swim_r",
+      "fps": 30.0,
+      "frames": 39,
+      "last_frame_seconds": 1.2666666666666666,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.006854170910943469,
+        0.007086654387123081,
+        0.0011147139689622802,
+        -0.01299274533012364,
+        2.866120919448555e-06,
+        -0.00022196811485381885,
+        0.9999155660808207
+      ],
+      "position_min_meters": [
+        0.006854170910943469,
+        0.007086654351787125,
+        0.0011147105169824533
+      ],
+      "position_max_meters": [
+        0.006854171635153157,
+        0.0070866545569194805,
+        0.0011147139689622802
+      ],
+      "position_range_meters": [
+        7.242096878787296e-10,
+        2.0513235554631137e-10,
+        3.4519798269849744e-09
+      ],
+      "rotation_peak_degrees_from_idle": 1.489118146272234,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0018047522852566668
+    },
+    {
+      "name": "swim_up",
+      "fps": 30.000001907348633,
+      "frames": 40,
+      "last_frame_seconds": 1.299999917348231,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.006854188240212478,
+        0.0070868078298711445,
+        0.0011146987547973187,
+        -7.114027327232227e-08,
+        -1.806896315876321e-08,
+        1.1740182318372233e-05,
+        0.9999999999310815
+      ],
+      "position_min_meters": [
+        0.006854188240212478,
+        0.0070868078298711445,
+        0.0011146987547973187
+      ],
+      "position_max_meters": [
+        0.006854188240212478,
+        0.0070868078298711445,
+        0.0011146987547973187
+      ],
+      "position_range_meters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_peak_degrees_from_idle": 0.30174930674388817,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0012780703468053538
+    },
+    {
+      "name": "swim_down",
+      "fps": 30.000001907348633,
+      "frames": 44,
+      "last_frame_seconds": 1.43333324220446,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.006854186123298681,
+        0.007086649746939733,
+        0.0011147073883367058,
+        1.7776276562925034e-05,
+        -3.334677534072739e-08,
+        2.8279448874912044e-05,
+        0.9999999994421378
+      ],
+      "position_min_meters": [
+        0.006854186123298681,
+        0.007086649746939733,
+        0.001114704006003624
+      ],
+      "position_max_meters": [
+        0.006854186661331256,
+        0.007086649844827209,
+        0.0011147073883367058
+      ],
+      "position_range_meters": [
+        5.380325750897752e-10,
+        9.788747590278035e-11,
+        3.3823330817996794e-09
+      ],
+      "rotation_peak_degrees_from_idle": 0.3615894459389425,
+      "endpoint_position_distance_meters": 0.0,
+      "endpoint_rotation_distance_degrees": 0.0017289993533653497
+    },
+    {
+      "name": "swim_sprint",
+      "fps": 29.999998092651367,
+      "frames": 33,
+      "last_frame_seconds": 1.0666667344835112,
+      "camera_parent_chain": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Spine1",
+        "Spine2",
+        "Neck",
+        "Head",
+        "Camera_Root",
+        "Camera_Joint"
+      ],
+      "first_pose_xyz_xyzw": [
+        0.004222261182332028,
+        -0.009577532549494006,
+        -0.0010991357950495585,
+        -3.7436761370013074e-06,
+        2.1791977515761178e-05,
+        -3.3730929488674576e-05,
+        0.9999999991866595
+      ],
+      "position_min_meters": [
+        0.004204373352879372,
+        -0.009577532559828406,
+        -0.0010991367045686557
+      ],
+      "position_max_meters": [
+        0.004222261182332028,
+        -0.009577532549494006,
+        -0.0010991357950495585
+      ],
+      "position_range_meters": [
+        1.7887829452655282e-05,
+        1.0334400002420807e-11,
+        9.095190971891709e-10
+      ],
+      "rotation_peak_degrees_from_idle": 1.428920594299715,
+      "endpoint_position_distance_meters": 1.7887829475780833e-05,
+      "endpoint_rotation_distance_degrees": 0.008262968672932513
+    }
+  ]
+}

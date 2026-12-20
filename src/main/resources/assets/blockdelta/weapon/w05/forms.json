@@ -1,0 +1,7 @@
+{
+  "default": "angel",
+  "forms": {
+    "normal": "_normal",
+    "angel": ""
+  }
+}

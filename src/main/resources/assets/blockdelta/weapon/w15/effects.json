@@ -1,0 +1,171 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "surface",
+      "scalars": {
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "MRAMap": {},
+        "NCEMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "special_mask",
+        "flow_pattern": "special_mask",
+        "noise_pattern": "special_mask"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": false,
+      "translucent": false
+    },
+    "chain": {
+      "profile": "surface",
+      "scalars": {
+        "UVPannerX": 0.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "MRAMap": {},
+        "NCEMap": {}
+      },
+      "bindings": {
+        "blade": "chain_blade",
+        "normal": "chain_normal",
+        "mra": "chain_mra",
+        "special_mask": "chain_special_mask",
+        "energy_pattern": "chain_special_mask",
+        "flow_pattern": "chain_special_mask",
+        "noise_pattern": "chain_special_mask"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": false,
+      "translucent": false
+    },
+    "detail": {
+      "profile": "surface",
+      "scalars": {
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "MRAMap": {},
+        "NCEMap": {}
+      },
+      "bindings": {
+        "blade": "detail_blade",
+        "normal": "detail_normal",
+        "mra": "detail_mra",
+        "special_mask": "detail_special_mask",
+        "energy_pattern": "detail_special_mask",
+        "flow_pattern": "detail_special_mask",
+        "noise_pattern": "detail_special_mask"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": false,
+      "translucent": false
+    },
+    "glass": {
+      "profile": "nrmac",
+      "scalars": {
+        "GlassExponetIn": 4.0,
+        "GlassMax": 1.0,
+        "GlassBRF": 0.04,
+        "Thickness": 4096.0,
+        "LowQualityRoughness": 1.0,
+        "ThermalValueIOpacity": 10.0,
+        "Refraction": 1.0,
+        "DitherRandomValue": 1.0,
+        "DepthRange": 1.0,
+        "DepthOffset": 0.1,
+        "DitherAlphaIntensity": 1.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {},
+      "textures": {
+        "BaseColorMap": {},
+        "NRMap": {},
+        "MACMap": {}
+      },
+      "bindings": {
+        "blade": "glass_blade",
+        "normal": "glass_normal",
+        "mra": "glass_mra",
+        "special_mask": "glass_special_mask",
+        "energy_pattern": "glass_special_mask",
+        "flow_pattern": "glass_special_mask",
+        "noise_pattern": "glass_special_mask"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": false,
+      "translucent": true,
+      "alphaCutoff": 0.001
+    },
+    "motion_blur": {
+      "profile": "motion_blur",
+      "scalars": {
+        "Blur Shift": 3.0,
+        "Appear": 0.0,
+        "BlurTileYScale": 0.5,
+        "PannerX": -15.0,
+        "BlurTilePowExp": 1.0,
+        "OpacityDepthBias": 3.0,
+        "Opacity": 1.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "BlurColor": [
+          0.082589,
+          0.0759,
+          0.075313,
+          1.5
+        ]
+      },
+      "textures": {},
+      "bindings": {
+        "blade": "motion_blur_blade",
+        "energy_pattern": "motion_blur_blade",
+        "normal": "motion_blur_normal",
+        "mra": "motion_blur_mra",
+        "special_mask": "motion_blur_special_mask",
+        "flow_pattern": "motion_blur_blade",
+        "noise_pattern": "motion_blur_blade"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": true,
+      "translucent": true,
+      "alphaCutoff": 0.001
+    }
+  },
+  "clips": {}
+}

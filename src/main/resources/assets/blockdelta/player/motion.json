@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "weapons": {
+    "w01": {
+      "normal": {
+        "attack1": "w01/normal/attack1",
+        "attack2": "w01/normal/attack2",
+        "attack3": "w01/normal/attack3",
+        "equip": "w01/normal/equip",
+        "equip_special": "w01/normal/equip_special",
+        "idlePose": "w01/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w01/normal/prone_attack1",
+        "prone_attack2": "w01/normal/prone_attack2",
+        "prone_attack3": "w01/normal/prone_attack3",
+        "pronePose": "w01/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w01/normal/prone_equip",
+        "prone_equip_special": "w01/normal/prone_equip_special"
+      }
+    },
+    "w02": {
+      "normal": {
+        "attack1": "w02/normal/attack1",
+        "attack2": "w02/normal/attack2",
+        "attack3": "w02/normal/attack3",
+        "equip": "w02/normal/equip",
+        "equip_special": "w02/normal/equip_special",
+        "idlePose": "w02/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w02/normal/prone_attack1",
+        "prone_attack2": "w02/normal/prone_attack2",
+        "prone_attack3": "w02/normal/prone_attack3",
+        "pronePose": "w02/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w02/normal/prone_equip",
+        "prone_equip_special": "w02/normal/prone_equip_special"
+      }
+    },
+    "w03": {
+      "normal": {
+        "attack1": "w03/normal/attack1",
+        "attack2": "w03/normal/attack2",
+        "attack3": "w03/normal/attack3",
+        "equip": "w03/normal/equip",
+        "equip_special": "w03/normal/equip_special",
+        "idlePose": "w03/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w03/normal/prone_attack1",
+        "prone_attack2": "w03/normal/prone_attack2",
+        "prone_attack3": "w03/normal/prone_attack3",
+        "pronePose": "w03/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w03/normal/prone_equip",
+        "prone_equip_special": "w03/normal/prone_equip_special"
+      }
+    },
+    "w04": {
+      "normal": {
+        "attack1": "w04/normal/attack1",
+        "attack2": "w04/normal/attack2",
+        "attack3": "w04/normal/attack3",
+        "equip": "w04/normal/equip",
+        "equip_special": "w04/normal/equip_special",
+        "idlePose": "w04/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w04/normal/prone_attack1",
+        "prone_attack2": "w04/normal/prone_attack2",
+        "prone_attack3": "w04/normal/prone_attack3",
+        "pronePose": "w04/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w04/normal/prone_equip",
+        "prone_equip_special": "w04/normal/prone_equip_special"
+      }
+    },
+    "w05": {
+      "normal": {
+        "attack1": "w05/normal/attack1",
+        "attack2": "w05/normal/attack2",
+        "attack3": "w05/normal/attack3",
+        "equip": "w05/normal/equip",
+        "equip_special": "w05/normal/equip_special",
+        "idlePose": "w05/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w05/normal/prone_attack1",
+        "prone_attack2": "w05/normal/prone_attack2",
+        "prone_attack3": "w05/normal/prone_attack3",
+        "pronePose": "w05/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w05/normal/prone_equip",
+        "prone_equip_special": "w05/normal/prone_equip_special"
+      },
+      "angel": {
+        "attack1": "w05/normal/attack1",
+        "attack2": "w05/normal/attack2",
+        "attack3": "w05/normal/attack3",
+        "equip": "w05/normal/equip",
+        "equip_special": "w05/normal/equip_special",
+        "idlePose": "w05/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w05/angel/prone_attack1",
+        "prone_attack2": "w05/angel/prone_attack2",
+        "prone_attack3": "w05/angel/prone_attack3",
+        "pronePose": "w05/angel/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w05/angel/prone_equip",
+        "prone_equip_special": "w05/angel/prone_equip_special"
+      }
+    },
+    "w06": {
+      "sheathed": {
+        "sprint": "w06/sheathed/sprint",
+        "sprint_enter": "w06/sheathed/sprint_enter",
+        "equip": "w06/sheathed/equip",
+        "attack1": "w06/sheathed/attack1",
+        "attack2": "w06/sheathed/attack2",
+        "attack3": "w06/sheathed/attack3",
+        "idlePose": "w06/sheathed/idle_pose",
+        "idleReference": "common/idle",
+        "prone_attack1": "w06/sheathed/prone_attack1",
+        "prone_attack2": "w06/sheathed/prone_attack2",
+        "pronePose": "w06/sheathed/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w06/sheathed/prone_equip"
+      },
+      "drawn": {
+        "sprint": "w06/drawn/sprint",
+        "sprint_enter": "w06/drawn/sprint_enter",
+        "crouchPose": "w06/drawn/crouch_pose",
+        "crouchReference": "common/crouch",
+        "equip": "w06/drawn/equip",
+        "attack1": "w06/drawn/attack1",
+        "attack2": "w06/drawn/attack2",
+        "attack3": "w06/drawn/attack3",
+        "idlePose": "w06/drawn/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w06/drawn/prone_attack1",
+        "prone_attack2": "w06/drawn/prone_attack2",
+        "prone_attack3": "w06/drawn/prone_attack3",
+        "pronePose": "w06/drawn/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w06/drawn/prone_equip"
+      }
+    },
+    "w07": {
+      "normal": {
+        "attack1": "w07/normal/attack1",
+        "attack2": "w07/normal/attack2",
+        "attack3": "w07/normal/attack3",
+        "equip": "w07/normal/equip",
+        "equip_special": "w07/normal/equip_special",
+        "idlePose": "w07/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w07/normal/prone_attack1",
+        "prone_attack2": "w07/normal/prone_attack2",
+        "prone_attack3": "w07/normal/prone_attack3",
+        "pronePose": "w07/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w07/normal/prone_equip",
+        "prone_equip_special": "w07/normal/prone_equip_special"
+      }
+    },
+    "w08": {
+      "normal": {
+        "attack1": "w08/normal/attack1",
+        "attack2": "w08/normal/attack2",
+        "attack3": "w08/normal/attack3",
+        "equip": "w08/normal/equip",
+        "equip_special": "w08/normal/equip_special",
+        "idlePose": "w08/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w08/normal/prone_attack1",
+        "prone_attack2": "w08/normal/prone_attack2",
+        "prone_attack3": "w08/normal/prone_attack3",
+        "pronePose": "w08/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w08/normal/prone_equip",
+        "prone_equip_special": "w08/normal/prone_equip_special"
+      }
+    },
+    "w09": {
+      "normal": {
+        "attack1": "w09/normal/attack1",
+        "attack2": "w09/normal/attack2",
+        "attack3": "w09/normal/attack3",
+        "equip": "w09/normal/equip",
+        "equip_special": "w09/normal/equip_special",
+        "idlePose": "w09/normal/idle_pose",
+        "idleReference": "common/reference",
+        "prone_attack1": "w09/normal/prone_attack1",
+        "prone_attack2": "w09/normal/prone_attack2",
+        "prone_attack3": "w09/normal/prone_attack3",
+        "pronePose": "w09/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w09/normal/prone_equip",
+        "prone_equip_special": "w09/normal/prone_equip_special"
+      }
+    },
+    "w10": {
+      "normal": {
+        "attack1": "w10/normal/attack1",
+        "attack2": "w10/normal/attack2",
+        "attack3": "w10/normal/attack3",
+        "equip": "w10/normal/equip",
+        "inspect": "w10/normal/inspect",
+        "idlePose": "w10/normal/idle_pose",
+        "idleReference": "common/idle",
+        "prone_attack1": "w10/normal/prone_attack1",
+        "prone_attack2": "w10/normal/prone_attack2",
+        "prone_attack3": "w10/normal/prone_attack3",
+        "pronePose": "w10/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w10/normal/prone_equip",
+        "prone_inspect": "w10/normal/prone_inspect"
+      }
+    },
+    "unarmed": {
+      "normal": {
+        "attack1": "unarmed/normal/attack1",
+        "idlePose": "unarmed/normal/idlePose",
+        "idleReference": "unarmed/normal/idleReference",
+        "crouchPose": "unarmed/normal/crouchPose",
+        "crouchReference": "unarmed/normal/crouchReference",
+        "relaxed": "unarmed/normal/relaxed"
+      }
+    },
+    "medical_box": {
+      "normal": {
+        "medical_start": "medical_box/normal/medical_start",
+        "medical_loop": "medical_box/normal/medical_loop",
+        "medical_end": "medical_box/normal/medical_end",
+        "prone_medical_start": "medical_box/normal/prone_medical_start",
+        "prone_medical_loop": "medical_box/normal/prone_medical_loop",
+        "prone_medical_end": "medical_box/normal/prone_medical_end"
+      }
+    },
+    "strong_injector": {
+      "normal": {
+        "medical_start": "strong_injector/normal/medical_start",
+        "medical_loop": "strong_injector/normal/medical_loop",
+        "medical_end": "strong_injector/normal/medical_end",
+        "prone_medical_start": "strong_injector/normal/prone_medical_start",
+        "prone_medical_loop": "strong_injector/normal/prone_medical_loop",
+        "prone_medical_end": "strong_injector/normal/prone_medical_end"
+      }
+    },
+    "field_first_aid_kit": {
+      "normal": {
+        "medical_start": "field_first_aid_kit/normal/medical_start",
+        "medical_loop": "field_first_aid_kit/normal/medical_loop",
+        "medical_end": "field_first_aid_kit/normal/medical_end",
+        "prone_medical_start": "field_first_aid_kit/normal/prone_medical_start",
+        "prone_medical_loop": "field_first_aid_kit/normal/prone_medical_loop",
+        "prone_medical_end": "field_first_aid_kit/normal/prone_medical_end"
+      }
+    },
+    "battlefield_medical_box": {
+      "normal": {
+        "medical_start": "battlefield_medical_box/normal/medical_start",
+        "medical_loop": "battlefield_medical_box/normal/medical_loop",
+        "medical_end": "battlefield_medical_box/normal/medical_end",
+        "prone_medical_start": "battlefield_medical_box/normal/prone_medical_start",
+        "prone_medical_loop": "battlefield_medical_box/normal/prone_medical_loop",
+        "prone_medical_end": "battlefield_medical_box/normal/prone_medical_end"
+      }
+    },
+    "w11": {
+      "normal": {
+        "equip": "w11/normal/equip",
+        "attack1": "w11/normal/attack1",
+        "prone_attack1": "w11/normal/prone_attack1",
+        "attack2": "w11/normal/attack2",
+        "prone_attack2": "w11/normal/prone_attack2",
+        "attack3": "w11/normal/attack3",
+        "prone_attack3": "w11/normal/prone_attack3",
+        "idlePose": "w11/normal/idle_pose",
+        "idleReference": "common/reference",
+        "pronePose": "w11/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w11/normal/prone_equip",
+        "equip_special": "w11/normal/equip_special",
+        "prone_equip_special": "w11/normal/prone_equip_special"
+      }
+    },
+    "w12": {
+      "normal": {
+        "equip": "w12/normal/equip",
+        "attack1": "w12/normal/attack1",
+        "prone_attack1": "w12/normal/prone_attack1",
+        "attack2": "w12/normal/attack2",
+        "prone_attack2": "w12/normal/prone_attack2",
+        "idlePose": "w12/normal/idle_pose",
+        "idleReference": "common/reference",
+        "pronePose": "w12/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w12/normal/prone_equip"
+      }
+    },
+    "w13": {
+      "normal": {
+        "equip": "w13/normal/equip",
+        "attack1": "w13/normal/attack1",
+        "prone_attack1": "w13/normal/prone_attack1",
+        "attack2": "w13/normal/attack2",
+        "prone_attack2": "w13/normal/prone_attack2",
+        "idlePose": "w13/normal/idle_pose",
+        "idleReference": "common/reference",
+        "pronePose": "w13/normal/prone_pose",
+        "proneReference": "common/prone_reference",
+        "prone_equip": "w13/normal/prone_equip"
+      }
+    },
+    "w14": {
+      "normal": {
+        "equip": "w14/normal/equip",
+        "prone_equip": "w14/normal/prone_equip",
+        "attack1": "w14/normal/attack1",
+        "prone_attack1": "w14/normal/prone_attack1",
+        "attack2": "w14/normal/attack2",
+        "prone_attack2": "w14/normal/prone_attack2",
+        "attack3": "w14/normal/attack3",
+        "prone_attack3": "w14/normal/prone_attack3",
+        "equip_special": "w14/normal/equip_special",
+        "prone_equip_special": "w14/normal/prone_equip_special",
+        "idlePose": "w14/normal/idle_pose",
+        "idleReference": "common/reference",
+        "pronePose": "w14/normal/prone_pose",
+        "proneReference": "common/prone_reference"
+      }
+    },
+    "w15": {
+      "normal": {
+        "equip": "w15/normal/equip",
+        "prone_equip": "w15/normal/prone_equip",
+        "attack1": "w15/normal/attack1",
+        "prone_attack1": "w15/normal/prone_attack1",
+        "attack2": "w15/normal/attack2",
+        "prone_attack2": "w15/normal/prone_attack2",
+        "attack3": "w15/normal/attack3",
+        "prone_attack3": "w15/normal/prone_attack3",
+        "equip_special": "w15/normal/equip_special",
+        "prone_equip_special": "w15/normal/prone_equip_special",
+        "idlePose": "w15/normal/idle_pose",
+        "idleReference": "common/idle",
+        "pronePose": "w15/normal/prone_pose",
+        "proneReference": "common/prone_reference"
+      }
+    },
+    "w16": {
+      "normal": {
+        "equip": "w16/normal/equip",
+        "prone_equip": "w16/normal/prone_equip",
+        "attack1": "w16/normal/attack1",
+        "prone_attack1": "w16/normal/prone_attack1",
+        "attack2": "w16/normal/attack2",
+        "prone_attack2": "w16/normal/prone_attack2",
+        "idlePose": "w16/normal/idle_pose",
+        "idleReference": "common/reference",
+        "pronePose": "w16/normal/prone_pose",
+        "proneReference": "common/prone_reference"
+      }
+    },
+    "w17": {
+      "normal": {
+        "equip": "w17/normal/equip",
+        "prone_equip": "w17/normal/prone_equip",
+        "attack1": "w17/normal/attack1",
+        "prone_attack1": "w17/normal/prone_attack1",
+        "attack2": "w17/normal/attack2",
+        "prone_attack2": "w17/normal/prone_attack2",
+        "idlePose": "w17/normal/idle_pose",
+        "idleReference": "common/reference",
+        "pronePose": "w17/normal/prone_pose",
+        "proneReference": "common/prone_reference"
+      }
+    },
+    "w18": {
+      "normal": {
+        "equip": "w18/normal/equip",
+        "prone_equip": "w18/normal/prone_equip",
+        "attack1": "w18/normal/attack1",
+        "prone_attack1": "w18/normal/prone_attack1",
+        "attack2": "w18/normal/attack2",
+        "prone_attack2": "w18/normal/prone_attack2",
+        "attack3": "w18/normal/attack3",
+        "prone_attack3": "w18/normal/prone_attack3",
+        "idlePose": "w18/normal/idle_pose",
+        "idleReference": "common/reference",
+        "pronePose": "w18/normal/prone_pose",
+        "proneReference": "common/prone_reference"
+      }
+    },
+    "w19": {
+      "normal": {
+        "equip": "w19/normal/equip",
+        "prone_equip": "w19/normal/prone_equip",
+        "attack1": "w19/normal/attack1",
+        "prone_attack1": "w19/normal/prone_attack1",
+        "attack2": "w19/normal/attack2",
+        "prone_attack2": "w19/normal/prone_attack2",
+        "attack3": "w19/normal/attack3",
+        "prone_attack3": "w19/normal/prone_attack3",
+        "idlePose": "w19/normal/idle_pose",
+        "idleReference": "common/reference",
+        "pronePose": "w19/normal/prone_pose",
+        "proneReference": "common/prone_reference"
+      }
+    }
+  }
+}

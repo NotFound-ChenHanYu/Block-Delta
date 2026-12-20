@@ -1,0 +1,28 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "profile": "surface",
+      "scalars": {
+        "NonmetalSpecularIntensity": 0.35,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {},
+      "textures": {
+        "BaseColorMap": {},
+        "NCEMap": {},
+        "MRAMap": {}
+      },
+      "bindings": {
+        "blade": "blade",
+        "normal": "normal",
+        "mra": "mra",
+        "special_mask": "special_mask",
+        "energy_pattern": "energy_pattern"
+      },
+      "baseAlphaIsOpacity": false,
+      "twoSided": false
+    }
+  },
+  "clips": {}
+}

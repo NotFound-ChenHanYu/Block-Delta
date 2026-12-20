@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "coordinateSpace": "camera",
+  "props": {
+    "harmonica": {
+      "resourceRoot": "props/harmonica/",
+      "materials": [
+        "harmonica"
+      ],
+      "clips": {
+        "inspect": {
+          "start": 0.0001,
+          "end": 15.349999
+        }
+      }
+    }
+  }
+}
