@@ -1,0 +1,22 @@
+{
+  "tool": "Procyon",
+  "version": "0.6.0",
+  "official_release": "https://github.com/mstrobel/procyon/releases/tag/v0.6.0",
+  "download_url": "https://github.com/mstrobel/procyon/releases/download/v0.6.0/procyon-decompiler-0.6.0.jar",
+  "bytes": 2004704,
+  "sha256": "821da96012fc69244fa1ea298c90455ee4e021434bc796d3b9546ab24601b779",
+  "self_contained": true,
+  "extra_dependencies": [],
+  "java25_probe": {
+    "input_major": 69,
+    "decompiled": true,
+    "recompiled_with_javac25": true,
+    "features": [
+      "record",
+      "compact canonical constructor",
+      "switch expression",
+      "invokedynamic string concatenation"
+    ],
+    "observed_bug": "public modifier removed from top-level record"
+  }
+}

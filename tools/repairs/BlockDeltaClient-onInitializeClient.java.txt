@@ -1,0 +1,30 @@
+    @Override
+    public void onInitializeClient() {
+        DisclaimerAcceptance.initialize(FabricLoader.getInstance().getConfigDir().resolve("blockdelta"));
+        ModKeyBindings.register();
+        ClientPlayNetworking.registerGlobalReceiver(WeaponFormPayload.TYPE, (payload, context) ->
+            context.client().execute(() -> WeaponFormSelection.beginFormChange(payload.form(), payload.pending(), payload.revision())));
+        ClientPlayNetworking.registerGlobalReceiver(ActionResponsePayload.TYPE, (payload, context) ->
+            context.client().execute(() -> animationController.applyAttackResponse(payload.request(), payload.accepted(), payload.retryAfter())));
+        ClientPlayNetworking.registerGlobalReceiver(AnimationStatePayload.TYPE, (payload, context) ->
+            context.client().execute(() -> ClientPlayerHooks.receiveAnimationState(payload.state())));
+        WeaponRegistry.weapons.forEach(WeaponRenderPipelines::preloadWeaponPipelines);
+        ClientRuntimeRegistration.registerRuntimeFlag(BlockDeltaClient::shouldHandleWeaponInput);
+        ClientTickEvents.START_CLIENT_TICK.register(client -> {
+            animationController.cancelInspect();
+            ClientPlayerHooks.tick();
+            boolean warning = inputGate.update(client.getConnection(), client.level != null && client.player != null && !MinecraftClientAccess.isScreenOpen(),
+                client.player != null && (isWeaponStack(client.player.getMainHandItem()) || isWeaponStack(client.player.getOffhandItem())),
+                client.getFps(), System.nanoTime() / 1.0E9);
+            if (warning) MinecraftClientAccess.showMessage(Component.translatable("blockdelta.low_fps_warning"));
+        });
+        ModelLoadingPlugin.register(context -> context.modifyItemModelAfterBake().register((itemModel, bakeContext) -> {
+            if (MedicalItemType.forIdentifier(bakeContext.itemId().toString()) != null) return new MedicalItemModel(itemModel);
+            WeaponDefinition weapon = WeaponRegistry.findWeapon(bakeContext.itemId().toString());
+            if (weapon == null) return itemModel;
+            ItemModel.Unbaked sourceModel = bakeContext.sourceModel();
+            Identifier baseModel = sourceModel instanceof CuboidItemModelWrapper.Unbaked cuboid ? cuboid.model()
+                : Identifier.fromNamespaceAndPath("blockdelta", "item/" + weapon.itemIdentifier());
+            return WeaponItemModel.bake(weapon, bakeContext.bakingContext(), baseModel, bakeContext.transformation());
+        }));
+    }

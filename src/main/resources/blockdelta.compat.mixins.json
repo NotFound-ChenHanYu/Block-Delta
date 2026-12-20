@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "blockdelta.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AudioChannelMixin",
+    "AudioLibraryMixin",
+    "SoundEngineMixin",
+    "ProtectedResourceFallbackMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

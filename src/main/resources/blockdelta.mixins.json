@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "package": "blockdelta.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "TitleScreenMixin",
+    "MinecraftMixin",
+    "FirstPersonHandsAndItemsRendererMixin",
+    "GameRendererMixin",
+    "CameraMixin",
+    "HudMixin",
+    "ItemStackTooltipMixin",
+    "LivingEntityRendererInvoker",
+    "AvatarRenderStateMixin",
+    "AvatarRendererMixin",
+    "PlayerModelMixin",
+    "HumanoidArmorLayerMixin",
+    "ModelMixin",
+    "PlayerItemInHandLayerMixin",
+    "ShaderResourceFallbackMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "PlayerCrawlingMixin",
+    "ServerPlayerMixin",
+    "ServerGamePacketListenerMixin",
+    "AbstractContainerMenuMixin"
+  ]
+}
