@@ -18,13 +18,6 @@ $env:Path = "$env:JAVA_HOME\bin;$env:Path"
 
 使用其他 JDK 25 安装时，把 `JAVA_HOME` 改为对应目录。Minecraft、Fabric Loader、Fabric API 和可选 Mod Menu 的版本在 [gradle.properties](gradle.properties) 中；构建配置见 [build.gradle](build.gradle)。
 
-最终 `gradlew --offline build` 已通过，产物静态审计零错误：
-
-- [Mod JAR](build/libs/blockdelta-deobf-1.1-deobf.jar)：588,202,914 字节。
-- [源码 JAR](build/libs/blockdelta-deobf-1.1-deobf-sources.jar)：326,495 字节。
-- Mod SHA-256：`93ec54476ab489423631ae7f977668ff46f4f30aebe4bb96ba668e20d9eb3909`。
-- [构建日志](analysis/gradle-final-build.log)、[最终审计](analysis/final-artifact-verification.json)、[客户端复测](analysis/client-runtime-verification.json)。
-
 JAR 包含 262 个 Java 25 类文件（260 个源文件加两个编译器生成类），native 方法、混淆标识、自定义混淆 bootstrap 和 JNIC 依赖均为 0；1,906 个恢复资源及 55 个原明文资源全部匹配 SHA-256。
 
 完整 Gradle `clean build` 已执行成功，记录为 [gradle-build.log](analysis/gradle-build.log)。客户端实测发现问题后的修复版本打包记录为 [gradle-final-build.log](analysis/gradle-final-build.log)，最终产物以对应日志和静态审计报告为准。
