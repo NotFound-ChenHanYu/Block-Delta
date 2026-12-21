@@ -1,4 +1,7 @@
-# Block Delta 可读源码重建工程
+# Open BlockDelta
+<img width="258" height="246" alt="deobf3" src="https://github.com/user-attachments/assets/3a002b1f-ef71-4d21-93a4-f19d8740c2b6" /><img width="1280" height="1150" alt="hack" src="https://github.com/user-attachments/assets/7ab5fc4c-944c-41b6-b9b5-08646f86863f" />
+<img width="896" height="888" alt="deobf" src="https://github.com/user-attachments/assets/c4c21f04-58db-4436-a66d-b7f1e5729612" />
+
 
 本目录是从 `blockdelta-fabric-26.3-1.1-windows-x86_64.jar` 恢复的 Fabric Mod Java 工程。`src/main/java` 是最终维护源码，`src/main/resources` 包含已认证恢复的明文资源、重新编写的 Fabric 元数据和 Mixin 配置。Gradle 构建直接使用这些文件，不需要原始 JAR、JNIC DAT、原生 DLL 或 `analysis` 中的中间 JAR。
 
